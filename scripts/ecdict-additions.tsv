@@ -1,0 +1,109 @@
+# Words ECDICT doesn't have, added by build-ecdict.py: word, tab, translation, and for a single word its
+# inflected forms (tab, ECDICT's exchange style: s plural, p past, d past participle, i -ing, 3 third person),
+# each added as a word that leads back to it. Current terms a reader meets in news and on screens, written for
+# Dict (Wikidata's zh labels, CC0, consulted), under the project licence. An entry ECDICT gains later is left to it.
+blockchain	n. 区块链	s:blockchains
+cryptocurrency	n. 加密货币, 数字货币	s:cryptocurrencies
+bitcoin	n. 比特币	s:bitcoins
+chatbot	n. 聊天机器人	s:chatbots
+deepfake	n. 深度伪造（用人工智能合成的以假乱真的图像、音视频）	s:deepfakes
+livestream	n. 直播\nv. 直播, 网络直播	s:livestreams/p:livestreamed/d:livestreamed/3:livestreams
+metaverse	n. 元宇宙	s:metaverses
+crowdfunding	n. 众筹
+ransomware	n. 勒索软件
+binge-watch	v. 刷剧, 一口气追看（剧集）	p:binge-watched/d:binge-watched/3:binge-watches
+gig economy	n. 零工经济
+social distancing	n. 保持社交距离
+clickbait	n. 标题党, 诱饵式标题
+upcycling	n. 升级再造, 旧物改造
+microplastic	n. 微塑料	s:microplastics
+esports	n. 电子竞技, 电竞
+large language model	n. 大语言模型
+fintech	n. 金融科技
+cybersecurity	n. 网络安全
+big data	n. 大数据
+data breach	n. 数据泄露
+two-factor authentication	n. 双因素认证, 双重验证
+QR code	n. 二维码
+net zero	n. 净零排放
+5G	n. 第五代移动通信技术, 5G
+livestreaming	n. 直播, 网络直播
+vlogger	n. 视频博主, Vlog 博主	s:vloggers
+retweet	v. 转发（推文）\nn. 转发的推文	p:retweeted/d:retweeted/i:retweeting/3:retweets/s:retweets
+unfollow	v. 取消关注	p:unfollowed/d:unfollowed/i:unfollowing/3:unfollows
+doomscrolling	n. 末日刷屏（不停刷看坏消息）
+doomscroll	v. 不停刷看坏消息	p:doomscrolled/d:doomscrolled/3:doomscrolls
+binge-watching	n. 刷剧, 连续追剧
+generative AI	n. 生成式人工智能
+prompt engineering	n. 提示词工程
+augmented reality	n. 增强现实, AR
+smartwatch	n. 智能手表	s:smartwatches
+e-scooter	n. 电动滑板车	s:e-scooters
+autonomous vehicle	n. 自动驾驶汽车
+ride-hailing	n. 网约车, 网络叫车
+rideshare	n. 拼车; 网约车\nv. 拼车	p:rideshared/d:rideshared/i:ridesharing/3:rideshares/s:rideshares
+gig worker	n. 零工, 零工经济从业者
+remote work	n. 远程办公
+hybrid work	n. 混合办公（部分远程、部分到岗）
+work from home	v. 居家办公
+coworking	n. 共享办公, 联合办公
+digital nomad	n. 数字游民
+edtech	n. 教育科技
+password manager	n. 密码管理器
+SaaS	abbr. 软件即服务（software as a service）
+dark mode	n. 深色模式, 暗黑模式
+screen time	n. 屏幕使用时间
+app store	n. 应用商店
+mobile payment	n. 移动支付
+digital wallet	n. 数字钱包, 电子钱包
+e-wallet	n. 电子钱包	s:e-wallets
+crowdsourcing	n. 众包
+sharing economy	n. 共享经济
+renewable energy	n. 可再生能源
+plant-based	a. 植物性的, 植物基的
+zero waste	n. 零废弃, 零浪费
+fast fashion	n. 快时尚
+long COVID	n. 长新冠, 新冠后遗症
+COVID	n. 新冠肺炎, 新型冠状病毒病
+contact tracing	n. 接触者追踪
+self-isolate	v. 自我隔离	p:self-isolated/d:self-isolated/i:self-isolating/3:self-isolates
+PCR test	n. 核酸检测, PCR 检测
+antigen test	n. 抗原检测
+telehealth	n. 远程医疗
+neurodivergent	a. 神经发育非典型的, 神经多样性的（如自闭症、多动症等）\nn. 神经多样性人士	s:neurodivergents
+neurodiversity	n. 神经多样性
+gaslighting	n. 煤气灯操纵, 精神操控（使对方怀疑自己的认知）
+cancel culture	n. 取消文化（公开抵制、封杀）
+virtue signalling	n. 美德信号, 道德表态（公开表态以显示自己品德高尚）
+fake news	n. 假新闻
+post-truth	a. 后真相的
+filter bubble	n. 过滤气泡, 信息茧房
+quiet quitting	n. 安静辞职, 躺平式工作（只做分内的事）
+side hustle	n. 副业
+content creator	n. 内容创作者
+go viral	v. 走红, 迅速传播, 爆火
+overtourism	n. 过度旅游
+influencer marketing	n. 网红营销, 达人营销
+e-reader	n. 电子阅读器	s:e-readers
+smart home	n. 智能家居
+smart speaker	n. 智能音箱
+voice assistant	n. 语音助手
+mansplain	v. （男性）居高临下地向女性解释, 爹味说教	p:mansplained/d:mansplained/i:mansplaining/3:mansplains
+hangry	a. 饿到发火的（口）
+hygge	n. 惬意, 舒适温馨感（丹麦生活理念）
+bubble tea	n. 珍珠奶茶
+plogging	n. 拾跑（边慢跑边捡垃圾）
+microtransaction	n. （游戏中的）小额交易, 内购	s:microtransactions
+loot box	n. （游戏中的）开箱, 战利品箱
+paywalled	a. 设有付费墙的, 需付费阅读的
+subscription economy	n. 订阅经济
+creator economy	n. 创作者经济
+attention economy	n. 注意力经济
+surveillance capitalism	n. 监控资本主义
+deplatform	v. 封禁（账号或用户）, 剥夺发声平台	p:deplatformed/d:deplatformed/i:deplatforming/3:deplatforms
+doxx	v. 人肉搜索, 公开（他人）隐私信息	p:doxxed/d:doxxed/3:doxxes
+doxxing	n. 人肉搜索, 曝光他人隐私
+catfishing	n. 网络诈骗式交友（用虚假身份在网上恋爱）
+swipe right	v. 右滑（在交友软件上表示喜欢）
+dating app	n. 交友软件, 约会应用
+vibe check	n. 感觉测试, 氛围检查（口）

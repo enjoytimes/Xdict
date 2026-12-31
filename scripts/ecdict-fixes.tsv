@@ -1,0 +1,944 @@
+# Corrected ECDICT glosses, applied by build-ecdict.py (word, tab, translation; "\n" between parts of speech, as in
+# ECDICT). For common words whose ECDICT gloss leads with dated senses or lacks the meaning they have today; the
+# gloss is a terminology hint to the model, never shown as a sense. Written for Dict, under the project licence.
+awful	a. 糟糕的, 极坏的; 可怕的; 很多的, 非常的（口）
+dreadful	a. 糟糕的, 极差的; 可怕的; 非常的（口）
+terrific	a. 极好的, 了不起的; 巨大的, 极度的
+tremendous	a. 巨大的, 极大的; 极好的, 了不起的
+fantastic	a. 极好的, 了不起的; 奇异的, 怪诞的; 空想的, 不切实际的
+awesome	a. 极好的, 了不起的（口）; 令人敬畏的, 令人惊叹的
+fabulous	a. 极好的, 绝妙的; 惊人的, 难以置信的; 传说中的
+egregious	a. 极其恶劣的, 过分的, 惊人的
+decimate	vt. 大量毁灭, 大批杀死; 大幅削减; （古罗马）每十人中处死一人
+literally	adv. 字面上地, 逐字地; 确实地, 真正地; （口, 加强语气）简直
+brave	a. 勇敢的, 无畏的\nn. 勇士\nvt. 勇敢地面对, 冒（风险）
+pretty	a. 漂亮的, 好看的, 优美的\nadv. 相当, 颇
+nice	a. 好的, 令人愉快的, 美好的; 友好的, 和蔼的; 精细的, 细微的
+cool	n. 凉爽, 凉爽的空气; 冷静, 镇定\na. 凉爽的; 冷静的; 冷淡的; 酷的, 很棒的（口）\nvi. 冷却, 平息\nvt. 使冷却, 使平静
+cloud computing	n. 云计算
+
+# Found by reviewing every ECDICT entry a learner is likely to meet (an exam tag, Oxford 3000 or Collins stars;
+# 19,344 entries): each flagged gloss was corrected, checked again by a second reviewer, and read before inclusion.
+a couple	两个, 几个, 一些; 一对夫妇, 夫妻俩
+aback	adv. (be taken aback) 吃惊, 震惊, 措手不及; 向后, 朝后; （航海）（帆）逆风地
+abysmal	a. 极坏的, 糟透的, 极度的; 深不可测的, 无底的
+AC	abbr. 交流电(alternating current), 空调(air conditioning)\n[计] 存取周期, 累加器, 声耦合器, 交流, 应用控制, 自动检查, 自动计算机
+actually	adv. 实际上, 事实上, 其实, 竟然
+adamant	a. 坚决的, 坚定不移的, 固执的\nn. 坚硬的东西
+address	n. 地址, 住址, 演说, 讲话\nvt. 处理, 解决(问题), 向…讲话, 称呼, 写地址\n[计] 地址, 寻址
+adorable	a. 可爱的, 讨人喜欢的
+advert	n. （英）广告\nvi. 提及, 谈到
+affection	n. 喜爱, 爱, 感情, 钟爱\n[医] 疾患, 病变, 病; 感情
+affordable	a. 买得起的, 负担得起的, 价格合理的
+agm	abbr. 年度大会(annual general meeting); 空对地导弹(air-to-ground missile)
+ain't	v. （口）不是, 没有 (am not, is not, are not, has not, have not 的缩略)
+air	n. 空气, 天空, 空中, 航空, 神态, 气氛, 旋律; (airs) 架子, 做作姿态\nvt. 播送, 播出, 公开发表(意见), 晾, 使通风, 炫耀
+album	n. 专辑, 唱片集, 相册, 集邮册, 粘贴簿
+AM	abbr. 上午(=a.m.), 调幅(amplitude modulation)\nv. 是(be的第一人称单数现在式)\n[计] 存取管理程序, 寻址方式, 地址标记, 调幅, 辅助存储器
+alien	n. 外星人, 外国人, 外侨\na. 外星的, 外国的, 陌生的, 格格不入的
+angler	n. 钓鱼者, 垂钓者; 鮟鱇鱼
+apocalypse	n. 世界末日, 大灾难, 浩劫; 天启, 启示
+apocalyptic	a. 世界末日的, 灾难性的, 预示灾祸的; 启示录的, 天启的
+apparently	adv. 看来, 似乎, 据说, 显然地, 表面上
+approaches	n. 方法, 途径, 接近（approach的复数）\nv. 接近, 靠近, 处理（approach的三单形式）
+APR	abbr. 年利率, 年百分率(annual percentage rate)\n[计] 替换通路再试器
+aqua	n. 水绿色, 浅绿色\na. 水绿色的\n[医] 水, 水剂
+arcade	n. 拱廊, 拱廊商业街, 游戏厅, 电子游戏机厅\n[医] 弓形组织, 连拱
+aria	n. 咏叹调, 独唱曲
+arise	vi. 出现, 产生, 发生, 起来, 起身
+aromatherapy	n. 芳香疗法, 香薰疗法
+assertive	a. 坚定自信的, 果断的, 敢于表达己见的; 武断的\n[法] 断言的
+assuming	conj. 假设, 假定(assuming that)\na. 傲慢的, 僭越的
+attrition	n. 消耗, 损耗, 减员, 人员流失; 摩擦, 磨损\n[医] 擦除术; 磨耗
+au pair	n. 互惠生（寄住当地家庭、帮做家务以学语言的外国年轻人）
+audition	n. 试演, 试镜, 试音; 听力, 听觉\nv. 试演, 试镜
+aural	a. 耳的, 听觉的, 听力的\n[医] 耳的; 先兆的
+austerity	n. 紧缩, 节俭, 简朴, 严峻, 苦行
+awkward	a. 尴尬的, 难堪的, 笨拙的, 棘手的, 不便的
+awkwardly	adv. 尴尬地, 笨拙地, 不便地
+babe	n. （口）宝贝, 亲爱的(称呼), 美女; 婴儿, 天真幼稚的人
+backfire	vi. 适得其反, 事与愿违, 逆火; 放迎面火(以阻止林火蔓延)\nn. 逆火, 回火; 迎面火(为阻止林火蔓延而放的火)
+backside	n. （口）屁股, 臀部; 背面, 后部
+backwater	n. 闭塞落后的地方, 停滞状态; 死水, 回水
+bands	n. 乐队, 带子, 条纹, 波段, 群, 帮（band的复数）
+bankruptcy	n. 破产, 倒闭, 彻底失败\n[经] 破产, 倒闭
+bash	v. 猛击, 痛打, 抨击\nn. 猛击, （口）盛大聚会
+bastard	n. （粗）混蛋, 家伙; 私生子, 劣货\na. 私生的, 杂种的, 不合标准的
+bastion	n. 堡垒, 捍卫者, 据点, 棱堡
+behave	vi. 表现, 举止, 运转; 守规矩, 举止端正\nvt. 使守规矩
+belabor	vt. 反复论述, 过分强调; 痛打, 抨击
+bikini	n. 比基尼泳装, 三点式泳装
+bimbo	n. （贬）徒有其表的女人, 花瓶
+bin	n. 垃圾箱, 箱子, (贮存谷物等的)容器\nvt. （英口）扔掉\n[计] 二进制, 商业信息网
+binge	n. 放纵, 狂吃狂饮, 狂欢\nvi. 狂吃, 狂饮, 放纵
+bingo	n. 宾果游戏(一种填数字卡的赌博游戏)\nint. （口）对了, 猜中了
+birdie	n. （高尔夫）小鸟球(低于标准杆一杆); 小鸟; 羽毛球
+bitch	n. （粗）婊子, 贱人, 泼妇; （口）难事, 苦差事; 母狗, 母狼, 母狐\nvi. （口）抱怨, 发牢骚
+biz	n. （口）生意, 行业 (business的缩略)
+blatant	a. 公然的, 明目张胆的, 明显的; 喧嚣的, 俗丽的
+blazer	n. 西装外套, 运动夹克
+blistering	a. 酷热的, 猛烈的, 尖刻的, 极快的\nn. 起泡, 生泡\n[医] 发疱, 发疱的
+blockbuster	n. 大片, 轰动一时的作品, 畅销书; 巨型炸弹
+bloody	a. 血腥的, 流血的, 有血的, 嗜杀的; （英口）该死的, 非常的\nadv. （英口）非常, 很
+booking	n. 预订, 预约; （演出等的）预约合同; （足球）黄牌警告
+bouncer	n. （酒吧、夜总会的）保安, 门卫; 跳跃的人
+bounty	n. 赏金, 奖金; 大量, 丰富; 慷慨, 宽大; 礼物\n[经] 奖励金, 补贴
+Bourbon	n. 波旁威士忌; 波旁王朝
+bra	n. 胸罩, 文胸, 奶罩\n[化] 左矢
+breadth	n. 宽度, 幅度; 广度, 广泛
+break-up	n. 分手, 破裂; 解体, 解散; 崩溃, 瓦解
+brit	n. （口）英国人; 小鲱鱼, 小海生动物
+broach	vt. 提出, 开始谈论（话题）; 在…上钻孔, 开（桶）\nvi. （鲸、潜艇等）冲出水面\nn. 烧肉叉, 钻头, 凿子
+broadly	adv. 大体上, 大致地; 广泛地, 宽广地; 明显地; 咧着嘴(笑)
+bromide	n. 陈词滥调, 老生常谈; 溴化物; 庸俗的人
+brownie	n. 布朗尼（巧克力蛋糕）, 果仁巧克力饼; 幼女童子军成员; 棕仙
+bruising	a. 激烈的, 残酷的, 使人筋疲力尽的\nn. 瘀伤, 青肿
+BSC	abbr. 理学士（Bachelor of Science）; 商学士（Bachelor of Science in Commerce）
+buff	n. 爱好者, 迷; 暗黄色, 浅黄色软皮; (in the buff) 裸体\nvt. 擦亮, 抛光\na. 暗黄色的; （口）肌肉发达的
+build-up	n. 积累, 增加, 集结; 准备阶段; 宣传, 吹捧
+bum	n. （口）屁股; 流浪汉, 懒汉\na. 劣质的, 没价值的\nvi. 游手好闲, 乞讨\nvt. 乞讨, 白要
+bumper	n. 保险杠, 缓冲器; 满杯\na. 丰盛的, 特大的
+butt	n. （口）屁股; 烟头; 粗大的一头, 枪托; 笑柄, 靶子\nv. 用头顶撞; 插嘴
+canteen	n. 食堂, 小卖部; 水壶; 餐具箱
+Capt	abbr. 上尉, 船长, 机长（Captain）
+captaincy	n. 队长（或船长、上尉）的职位或任期; 领导才能
+caravan	n. 房车, 旅行拖车; 大篷车; （穿越沙漠的）商队, 旅行队
+careen	vi. 歪歪斜斜地疾驶, 横冲直撞; 倾斜\nvt. 使（船）倾侧（以修理）\nn. 船的倾侧
+catwalk	n. （时装表演的）T形台, 走秀台; 狭窄通道, 桥上人行道
+cavalier	a. 漫不经心的, 傲慢的, 不在乎的\nn. 骑士, 骑手; 保皇党人
+caveat	n. 警告, 告诫; 附加说明, 限制条件\n[法] 中止诉讼程序的申请
+caves	n. 洞穴, 山洞（cave的复数）\nv. 塌陷, 屈服（cave的第三人称单数）
+CD-ROM	n. 只读光盘, 光盘
+Celt	n. 凯尔特人
+cerebral	a. 大脑的, 脑的; 理智的, 用脑的, 智力的\n[医] 大脑的
+cfc	abbr. 氯氟烃, 氟氯化碳（chlorofluorocarbon）
+challenged	a. （委婉）有残疾的, 有障碍的; 受到挑战的
+champ	n. （口）冠军\nv. 大声咀嚼; 焦急, 不耐烦
+char	v. 烧焦, 把…烧成炭\nn. 炭; （英）女清洁工, 杂务; 红点鲑
+cheeky	a. 厚脸皮的, 放肆的, 无礼的; 调皮的, 俏皮的
+chick	n. 小鸡, 雏鸟; （口）小妞, 少女; 竹帘
+chilling	a. 令人恐惧的, 令人毛骨悚然的; 寒冷的\nn. 冷却, 致冷
+chives	n. 细香葱, 香葱（chive的复数）
+choppy	a. （水面）波浪起伏的; 不连贯的, 断断续续的; 多变的\n[经] 震荡的
+chopper	n. （口）直升机; 砍刀, 切肉刀, 斧头\n[化] 切碎机; 斩波器; 断续器
+CID	abbr. （英国）刑事调查局（Criminal Investigation Department）
+circumstantial	a. （证据）间接的, 旁证的; 详尽的; 依照情况的
+circumvent	vt. 规避, 设法绕过（规则、困难）; 绕行; 包围; 智取
+clad	a. 穿着…的, 覆盖着…的\nvt. 覆盖, 包层\nclothe的过去式和过去分词
+clean-up	n. 清理, 扫除; 整顿, 肃清\n[经] 获利, 赚钱
+clearance	n. 清除, 清理; 许可, 批准; 间隙, 净空; 清仓（大甩卖）
+cleric	n. 牧师, 神职人员, 教士\na. 牧师的
+clinch	vt. 赢得, 确定, 达成（交易、协议）; 敲弯（钉子）\nv. （拳击中）扭抱\nn. 扭抱, 拥抱; 钉牢
+clone	n. 克隆, 无性繁殖系; 复制品, 翻版\nvt. 克隆, 复制\n[计] 代用件
+clout	n. 影响力, 势力; 敲击, 猛打\nvt. 猛击
+coach	n. 教练; 长途汽车, 大客车; （火车）客车车厢; 四轮大马车\nvt. 训练, 指导\nvi. 作指导
+cob	n. 玉米棒子, 玉米芯; 圆块; 矮脚马; 雄天鹅\nvt. 捣碎
+Co	abbr. 公司（Company）; 县, 郡（County）\n[医] 钴
+co-ordination	n. 协调, 配合; 协调能力\n[建] 配位
+Col.	abbr. 上校（Colonel）; 栏, 列（column）\n[医] 滤过
+cola	n. 可乐; 可乐果树\n[化] 可乐果; 可乐果属
+commitment	n. 承诺, 保证; 投入, 献身, 忠诚; 承担的义务; 委托\n[医] 收容, 院禁
+communicate	v. 交流, 沟通; 传达, 传递; 通讯, 联系; 传染（疾病）; （房间等）相通
+Communion	n. 圣餐（礼）; 共享, 交流, 恳谈; 宗教团体
+community centre	n. 社区活动中心
+community service	n. 社区服务（常作为对轻罪的惩罚）; 社会公益服务
+commute	vi. 通勤, 乘车上下班\nn. 通勤（路程）\nvt. 减刑; 交换, 折算
+compelling	a. 令人信服的, 有说服力的; 引人入胜的, 扣人心弦的; 强制的, 不可抗拒的
+competitiveness	n. 竞争力; 好胜心
+complimentary	a. 赞美的, 恭维的; 免费赠送的; 问候的
+compromising	a. 有损名誉的, 令人尴尬的, 暴露隐私的; 妥协的
+computing	n. 计算机技术, 计算机运用; 计算
+con	vt. （口）欺骗, 诈骗; 精读, 默记\nn. （口）骗局; 反对的理由, 反对者, 反对票; （口）囚犯\nadv. 从反面, 反对地\n[计] 控制台
+condescend	vi. 屈尊, 俯就; 以恩人自居, 摆架子
+condescending	a. 居高临下的, 傲慢的, 有优越感的; 故意屈尊的
+condominium	n. （产权独立的）公寓, 公寓大楼; 共管; 共同统治\n[经] 财产共有权
+conflate	vt. 混为一谈, 混淆; 合并, 融合
+congregation	n. （教堂的）会众, 信众; 集合, 聚集; 人群
+consistently	adv. 一贯地, 始终如一地, 一致地\n[计] 相容地
+consuming	a. 强烈的, 极度的, 吞噬一切的; 消耗的
+consultancy	n. 咨询公司, 顾问公司; 咨询服务; 顾问工作\n[经] 咨询业务, 咨询服务
+consumerism	n. 消费主义; 保护消费者利益运动
+contend	vt. 声称, 主张, 坚决认为\nvi. 竞争, 争夺; 斗争, 应付
+contents	n. 内容, 所含之物; 目录\n[计] 目录
+contradictory	a. 矛盾的, 相互抵触的; 反驳的\nn. 矛盾因素, 对立物
+convent	n. 女修道院, 修女会
+cope	vi. 应付, 处理, 对付\nn. 长袍, 斗篷式法衣
+corny	a. 老套的, 陈腐的, 俗气的; 多愁善感的; 谷类的
+cosmetic	n. 化妆品\na. 化妆用的, 美容的; 表面的, 装门面的
+cot	n. 婴儿床; 行军床, 帆布床; 小屋\n[医] 指套
+counter	n. 柜台, 计数器, 筹码\nv. 反驳, 反击, 对抗\na. 相反的\nadv. 相反地\n[计] 计数器
+coup	n. 政变; 成功之举, 妙举\n[医] 发作, 击
+court	n. 法院, 法庭; 球场; 宫廷, 朝廷; 庭院\nvt. 讨好, 追求, 招致\nvi. 求爱
+crammed	a. 塞满的, 挤满的\nv. 塞满（cram的过去式和过去分词）
+credential	n. 资历, 资格证明; 证书, 凭据; 国书\n[经] 凭证, 证书
+credentials	n. 资历, 资格; 证书, 证件, 身份证明; 国书, 信任状\n[法] 信用证, 证书
+creep	vi. 悄悄地移动, 爬行, 蠕动, 蔓延\nn. 爬行, 缓慢移动; （口）讨厌鬼, 怪人
+crippling	a. 造成严重损害的, 严重的; 使人残废的\nv. 使残废, 削弱(cripple的现在分词)
+crisp	a. 脆的, 酥脆的; 新鲜的, 挺括的; 清新的, 凉爽的; 干脆利落的, 简明的\nn. （英）炸薯片, 松脆物\nv. (使)变脆
+cropped	a. 剪短的, 修剪过的; 裁剪过的; 短款的\nv. 修剪, 裁剪(crop的过去式和过去分词)
+crops	n. 农作物, 庄稼; 收成(crop的复数)\n[医] 分批出现(疹)
+crotchety	a. 脾气坏的, 易怒的, 爱发牢骚的
+cubicle	n. (办公室)小隔间, 隔间; 更衣室; 小卧室\n[医] 小隔间(宿舍或病室中的)
+cult	n. 邪教, 异教团体; 狂热崇拜, 风靡; 膜拜, 祭仪\na. 受狂热追捧的, 小众崇拜的
+curate	vt. 策划, 策展, 组织(展览等); 精选, 整理(内容)\nn. 助理牧师
+curiously	adv. 好奇地; 奇怪地, 说来奇怪
+cutlery	n. 刀叉餐具, 餐具; 刀具; 刀具制造业
+cutting	n. 切割, 切下; 剪报; 插条; 路堑\na. 尖刻的, 伤人的; 锋利的; 刺骨的
+cyberspace	n. 网络空间, 赛博空间, 虚拟空间
+cyclone	n. 气旋, 旋风; 飓风\n[化] 旋流(分离,除尘)器
+dairy	n. 乳制品; 乳品店, 牛奶场, 乳品厂\na. 乳制的, 乳品的, 奶牛的
+damning	a. 证明有罪的, 足以定罪的, 极其不利的\nn. 诅咒
+darn	v. 织补\nn. 织补处\nint. （口）该死, 糟糕\na. （口）该死的\nadv. （口）非常
+dashing	a. 潇洒的, 帅气的, 时髦的; 精力充沛的, 勇敢的
+data	pl. 数据, 资料\n[计] 数据
+dawdle	v. 磨蹭, 拖延, 慢吞吞地走, 闲荡
+deactivate	vt. 停用, 关闭, 使失效, 使不起作用; 拆除(炸弹等的)引信; 撤销(部队)编制, 遣散
+deadpan	a. 面无表情的, 不动声色的, 冷面滑稽的\nn. 无表情的脸\nadv. 不动声色地
+decent	a. 像样的, 不错的, 相当好的; 正派的, 体面的; 得体的, 合适的; （口）友善的
+dedicated	a. 献身的, 专注的, 尽心尽力的; 专用的, 专门的
+defecate	vi. 排便, 解大便\nvt. 澄清, 净化
+defect	n. 缺陷, 缺点, 毛病\nvi. 叛逃, 变节, 投敌\n[医] 缺损, 缺陷
+defection	n. 叛逃, 背叛, 变节, 脱党
+definitive	a. 最终的, 决定性的, 确定的; 最权威的, 最完整的\nn. 限定词
+demise	n. 死亡; 消亡, 终止, 垮台\nvt. 让渡, 遗赠, 转让
+Demo	n. 演示, 示范; 样本唱片, 小样; 试用版; （口）示威游行\nvt. 演示
+demonstration	n. 示威游行, 示威; 示范, 演示; 证明, 表明\n[医] 示教, 实物教授
+demonstrative	a. 感情外露的, 热情的; 指示的; 说明的, 论证的\nn. 指示词
+demoralize	vt. 使士气低落, 使泄气, 使沮丧; 使道德败坏
+denigrate	vt. 诋毁, 贬低, 诽谤; 玷污
+dependency	n. 依赖, 依靠; 依赖关系, 依赖项; 属国, 属地\n[医] 从属
+deport	vt. 驱逐出境, 遣送出境; (~ oneself)举止, 表现\n[法] 放逐, 驱逐, 递解
+depressing	a. 令人沮丧的, 令人抑郁的, 沉闷的
+descended	a. 出身于…的, 是…后裔的\nv. 下降, 下来(descend的过去式和过去分词)
+despite	prep. 尽管, 虽然\nn. 怨恨, 轻视
+detox	n. 戒毒, 戒酒, 戒瘾治疗; 排毒; 戒瘾所\nv. 戒毒, 戒瘾; 排毒
+devious	a. 狡猾的, 不正直的, 不择手段的; 迂回的, 曲折的
+devolution	n. 权力下放, 分权; 移交, 转让\n[医] 退化, 异化
+diet	n. 日常饮食, 饮食; 节食, 规定饮食; 议会\nvi. 节食\nvt. 使节食
+differently	adv. 不同地, 以不同方式, 有区别地
+diner	n. 用餐者; （美）小餐馆, 路边餐馆; (火车)餐车
+dimension	n. 方面, 维度; 尺寸, 大小; 规模, 范围; 维, 次元\nvt. 标出尺寸
+disastrous	a. 灾难性的, 损失惨重的; 极糟糕的, 彻底失败的
+discography	n. 唱片目录, 作品目录; 唱片研究\n[医] 椎间盘造影术
+discretionary	a. 自由裁量的, 酌情决定的; 可自由支配的
+discriminatory	a. 歧视性的, 差别对待的, 不公平的; 有辨别力的
+disposable	a. 一次性的, 用后即弃的; 可自由支配的(收入)\nn. 一次性用品
+disrupt	vt. 扰乱, 打乱, 使中断; 使分裂, 使瓦解; 颠覆(行业)\na. 分裂的, 中断的
+disturbed	a. 心烦意乱的, 不安的; 有精神障碍的, 心理失常的; 混乱的, 被扰乱的
+ditch	n. 沟渠, 水沟\nvt. （口）抛弃, 丢弃, 甩掉; 在...开沟; 使(飞机)在水上迫降\nvi. 开沟; (飞机)在水上迫降
+dither	vi. 犹豫不决, 踌躇\nn. 犹豫不决, 紧张不安; 发抖
+dodgy	a. （口）可疑的, 不可靠的, 靠不住的; 有毛病的, 危险的; 狡猾的
+download	vt. 下载\nn. 下载, 下载的文件
+downside	n. 缺点, 不利方面, 负面; 下行风险, 下降趋势
+drawn	a. 憔悴的, 疲惫的; 平局的; 拉开的, 拔出的\nv. draw的过去分词
+draws	n. 平局; 抽签; 吸引人的事物(draw的复数)\nv. 画; 拉; 吸引(draw的第三人称单数)
+drop-out	n. 退学者, 辍学者; 退出者\n[计] 信号丢失
+dumb	a. 哑的, 不能说话的, 沉默的; （口）愚蠢的, 笨的\n[医] 哑的
+dumpling	n. 饺子, 汤团; 团子, (英式)面团布丁
+duo	n. 二人组, 搭档, 一对; 二重唱, 二重奏
+duties	n. 职责, 任务, 职务; 关税, 税(duty的复数)
+dynamics	n. 动力学; 动态, 发展变化; (人际)互动关系; (音乐)力度\n[化] 动力学
+dynamism	n. 活力, 精力, 干劲; 物力论, 动力说
+earlier	adv. 较早地, 早些时候, 之前\na. 较早的, 早先的, 以前的(early的比较级)
+earliest	a. 最早的, 最初的\nadv. 最早(early的最高级)
+earthy	a. 粗俗的, 直率的, 朴实的; 泥土的, 土质的, 有泥土味的
+edgy	a. 紧张不安的, 焦躁的; 前卫的, 新潮的; 锋利的
+effects	n. 效果, 影响(effect的复数); 特效; 财物, 个人财产\n[经] 动产, 财物
+effete	a. 软弱无能的, 颓废的; 女人气的, 柔弱的; 衰微的, 枯竭的
+efficiently	adv. 高效地, 有效率地
+elderly	a. 上了年纪的, 年老的\nn. 老年人(the elderly)
+elements	n. 元素, 要素, 成分(element的复数); 原理, 基础; 自然力, 恶劣天气
+elitist	n. 精英主义者, 优越感强的人\na. 精英主义的, 高人一等的
+embarrassment	n. 尴尬, 难堪, 窘迫; 令人尴尬的人(或事); 困难, 拮据\n[医] 窘迫
+emerging	a. 新兴的, 新出现的, 发展中的\nv. 出现(emerge的现在分词)
+emission	n. 排放, 排放物; 发出, 散发, 发射\n[医] 发射, 遗精
+engaged	a. 已订婚的; 忙碌的, 从事于…的; (电话等)占线的, 使用中的
+engross	vt. 使全神贯注, 吸引(注意力); 独占(市场); 正式誊写
+entitled	a. 有权的, 有资格的; 名为…的, 题为…的; 自认为理应享有特权的
+envisage	vt. 设想, 展望, 预见; 想象
+epic	n. 史诗, 叙事诗; 史诗般的作品\na. 史诗般的, 宏大的, 壮丽的; （口）极好的
+epitomize	vt. 是…的典型, 集中体现, 象征; 概括, 摘要
+eponymous	a. 同名的, 以…命名的
+erection	n. 勃起; 建造, 竖立, 直立; 建筑物\n[化] 装配
+erratic	a. 不稳定的, 无规律的, 古怪的, 反复无常的\nn. (地质)漂砾; 古怪的人
+ersatz	a. 代用的, 仿制的, 劣质的\nn. 代用品
+estate	n. 庄园, 地产, 不动产; 遗产, 财产; (英)住宅区, 工业区; (英)旅行轿车; (社会)等级, 阶层\n[经] 房地产, 遗产, 财产
+ethical	a. 伦理的, 道德的, 合乎道德的; (药品)凭处方出售的\n[医] 伦理的, 道德的
+Excellency	n. 阁下（对大使、总督等的尊称）
+except	prep. 除了...之外\nconj. 只是, 除非\nvt. 把...除外, 不计
+expanding	a. 扩大的, 扩张的, 发展中的, 膨胀的\n[机] 扩张工作
+expectant	a. 期待的, 期望的; 怀孕的, 即将做父母的\nn. 期待者, 候选人
+extravaganza	n. 盛大表演, 豪华娱乐活动, 盛事; 狂想作品
+facile	a. 轻率的, 肤浅的, 过分简单化的; 不费力的, 流畅的, 灵巧的
+fag	n. （英口）香烟; 苦差事, 累活; （美, 侮辱性）男同性恋者\nvi. 努力地工作\nvt. 使劳累
+fairly	adv. 相当地, 还算; 公平地, 公正地; 完全地, 简直
+fairness	n. 公平, 公正; (肤色)白皙, (头发)金黄\n[经] 公正, 适当
+fairway	n. (高尔夫)球道; 航道, 航路
+famously	adv. 众所周知地, 著名地; （口）极好地
+fancier	n. 爱好者, (动植物的)饲养者, 培育者\na. 更花哨的, 更高档的(fancy的比较级)
+fanfare	n. 号角齐鸣, 嘹亮的喇叭声; 大张旗鼓, 大肆宣扬
+fervent	a. 热情的, 热烈的, 强烈的
+fillet	n. 肉片, 鱼片, 里脊肉; 头带, 带子\nvt. 把(鱼、肉)切成片, 剔骨; 用带缚
+finesse	n. 技巧, 手腕, 精妙, 灵巧; (桥牌)飞牌\nv. 巧妙地处理, 用计谋处理; 出小牌
+first hand	a. 第一手的, 直接的\nadv. 直接地, 亲自
+fishy	a. （口）可疑的, 靠不住的; 鱼腥味的, 鱼似的; (眼神)呆滞的
+fitted	a. 合身的, 贴身的; (家具)嵌入式的, 按尺寸定做的; 配备…的(with); 适合…的(for/to)\nv. fit的过去式和过去分词
+flak	n. 严厉批评, 抨击; 高射炮火
+flat	a. 平的, 平坦的; 单调的, 乏味的; (轮胎)瘪的, (饮料)走气的, (电池)没电的; 固定的, 统一的(费用等); 断然的, 干脆的; 萧条的; (音)降半音的\nadv. 平直地, 断然地; 整(用于时间)\nn. (英)公寓, 套房; 平面, 平地, 平原; 瘪胎; (音)降号\nv. (使)变平
+flats	n. 公寓, 套房; 平底鞋; 平地, 浅滩, 低沼泽（flat的复数形式）
+flout	vt. 公然违抗, 藐视(法律、规则等)\nvi. 表示轻蔑\nn. 嘲笑, 轻视
+flotation	n. (公司)上市, 发行股票; 漂浮, 浮力\n[化] 浮选\n[医] 浮集(法), 浮选(法)
+flounder	vi. 挣扎, 折腾; 不知所措, 错乱地做事或说话; 陷入困境\nn. 比目鱼
+flowers	n. 花, 花卉（flower的复数）\n[医] 花; 升华制成的药物
+flurry	n. 一阵忙乱, 一阵(活动); 小阵雪, 阵风; 慌张\nvt. 使慌张\nvi. 慌张
+fling	n. 投掷; 短暂的放纵, 一时的风流韵事\nvt. 扔, 猛扔, 抛; 猛动(身体部位); 使陷入(某种状态); (~ oneself into)投身于\nvi. 猛冲
+follow-up	n. 后续行动, 跟进; 后续报道, 续集; 复查\na. 后续的, 跟进的
+follower	n. 追随者, 信徒, 拥护者; (社交媒体)关注者, 粉丝; 随从\n[电] 随动机
+footage	n. (影片、视频的)片段, 镜头, 录像; 英尺长度
+forensic	a. 法医的, 刑事鉴定的, 法庭科学的; 法庭的; 辩论的\nn. 辩论练习
+founding	n. 创立, 建立\na. 创始的, 创建的\n[计] 铸造
+fraught	a. 充满(危险、困难等)的; 忧虑的, 令人焦虑的, 紧张的
+freak	n. 怪人, 畸形人, 怪物; （口）…迷, 狂热爱好者; 怪异的事\na. 怪异的, 反常的\nv. （口）(使)极度激动, (使)吓坏
+frisk	vt. 搜身, 搜查\nvi. 欢跃, 蹦跳\nn. 搜身; 欢跃, 嬉戏
+fruitful	a. 富有成效的, 有成果的; 多产的, 结果实多的
+fruitless	a. 徒劳的, 无结果的; 不结果实的
+frustrate	vt. 使沮丧, 使懊恼; 挫败, 阻挠, 使落空
+frustration	n. 沮丧, 懊恼, 失意; 挫折, 受阻\n[医] 挫折
+fudge	n. 乳脂软糖; 敷衍, 蒙混; 胡说\nvt. 回避, 含糊其辞; 篡改, 捏造\nvi. 蒙混, 含糊其辞\nint. 胡说八道; 糟糕
+full-bodied	a. (酒、味道)醇厚的, 浓郁的; (声音)洪亮的; 丰满的
+fume	n. (有害的)烟, 气体; 愤怒\nvi. 发怒, 生气; 冒烟\nvt. 熏
+funding	n. 资金, 拨款, 经费; 提供资金\n[经] 债务转期
+fungal	a. 真菌的, 真菌引起的\n[医] 真菌的, 霉菌的
+funk	n. 放克音乐; 沮丧, 消沉; 恐惧, 怯懦; 臭味\nvt. 畏缩, 逃避
+funky	a. （口）时髦的, 新潮的, 别致的; (音乐)放克风格的; 古怪的; 有霉臭味的
+funny	a. 好笑的, 有趣的, 滑稽的; 奇怪的, 古怪的; （口）不舒服的\nn. 滑稽人物
+gag	n. 笑话, 噱头; 塞口物; 钳制言论\nvt. 塞住…的嘴, 压制言论\nvi. 作呕, 窒息
+gal	n. （口）女孩, 姑娘\n[化] 伽(加速度单位)
+gall	n. 厚颜无耻, 放肆; 胆汁; 怨恨; 擦伤; 五倍子\nvt. 使恼怒; 磨伤\nvi. 被磨伤
+galley	n. 桨帆船; (船、飞机上的)厨房; (印刷)长条校样
+gallic	a. (G-)高卢的, 高卢人的; (G-)法国的, 法国式的\n[化] 五倍子的, 没食子的; 镓的
+galvanize	vt. 激励, 激起, 促使(行动); 镀锌; 通电
+gaming	n. 电子游戏, 玩游戏; 赌博\n[法] 赌博, 赌赛
+gay	a. 同性恋的; （旧）快乐的, 欢快的, 艳丽的\nn. 同性恋者
+GDP	abbr. 国内生产总值（Gross Domestic Product）\n[化] 鸟苷二磷酸
+gear	n. 齿轮; (汽车)挡, 排挡; 装备, 用具, 衣服\nvt. 使适应, 调整, 使准备好\nvi. 连接上, 适合
+gender	n. 性别, 社会性别; (语法)性
+genetically	adv. 遗传上, 基因上; 起源上
+ghetto	n. (少数族裔)贫民区, 聚居区; 犹太人区
+gi	n. (柔道、空手道等的)练功服; 美国大兵(同GI)\na. 军用的; 美国军人的(同GI)
+gig	n. （口）现场演出, 演唱会; 临时工作, 零工; 轻便双轮马车, 赛艇, 鱼叉\nvi. 演出
+gimmick	n. 噱头, 花招, 吸引人的小玩意\nvt. 耍花招
+given	prep. 考虑到, 鉴于\na. 特定的, 规定的; 有…倾向的\nn. 已知事实\ngive的过去分词
+glaring	a. 明显的, 显眼的(错误等); 刺眼的, 耀眼的; 怒目而视的
+glib	a. 油嘴滑舌的, 能说会道的; 草率的, 肤浅的
+glitch	n. 小故障, 小毛病, 差错\n[计] 假信号
+glorious	a. 光荣的, 辉煌的; 壮丽的, 美好的, 极好的
+glowing	a. 热烈赞扬的; 发光的, 炽热的; 红润的, 鲜艳的\n[化] 辉光
+GM	abbr. 转基因的（genetically modified）; 通用汽车公司（General Motors）; 总经理（general manager）; 导弹（guided missile）; (国际象棋)特级大师（grandmaster）
+goodness	n. 善良, 仁慈; (食物的)营养\nint. 天哪, 哎呀
+goody	n. （口）好东西, 好吃的东西, 糖果; （电影中的）好人\nint. 太好了
+gorgeous	a. 非常漂亮的, 极好看的; （口）极好的, 令人愉快的; 华丽的, 灿烂的
+governing	a. 统治的, 管理的, 执政的\n[计] 调节, 控制
+gown	n. 女礼服, 长袍; (法官、学者等的)长袍, 法衣; (医院)病号服, 手术服; 睡袍; (与town相对)大学师生\nvt. 使穿长袍
+grapefruit	n. 葡萄柚, 西柚
+grapple	v. 努力解决, 设法对付(with); 扭打, 搏斗; 抓住\nn. 抓住, 扭打; 抓钩
+gravity	n. 重力, 地心引力; 严重性; 严肃, 庄重\n[化] 重力
+green	a. 绿色的; 环保的; 未成熟的, 无经验的; 新鲜的; 脸色发青的; 青春的\nn. 绿色; 草地, 草坪; (高尔夫)果岭; (pl.)蔬菜; (G-)绿党成员\nvt. 使绿化, 使环保
+Green Party	n. 绿党（以环境保护为主张的政党）
+greyhound	n. 灵缇, 灰狗(一种赛犬); 快速远洋船
+grim	a. 严峻的, 令人沮丧的; 严肃的, 冷酷的; 可怕的, 阴森的; 坚定的
+gripe	n. 抱怨, 牢骚; 肠绞痛; 紧握\nvi. 抱怨, 发牢骚\nvt. 使肠绞痛; 激怒
+grit	n. 勇气, 毅力; 砂砾, 粗砂\nvt. 咬紧(牙关); 铺砂砾\nvi. 摩擦作声
+groovy	a. （俚）极好的, 时髦的, 绝妙的; 槽的
+gross	a. 总的, 毛的; 严重的, 恶劣的; （口）恶心的, 令人作呕的; 粗俗的\nn. 总额; 罗(十二打)\nvt. 总共收入
+ground rule	n. 基本原则, 基本规则; (体育)场地规则
+grounded	a. 脚踏实地的, 理智的; (被罚)禁足的; (飞机)停飞的; 有根据的; [物]接地的
+guinea	n. 基尼(英国旧金币, 合21先令); (G-)几内亚(西非国家)
+guinea pig	n. 豚鼠, 天竺鼠; 实验对象, 试验品
+guru	n. 专家, 权威, 大师; (印度教)古鲁, 宗师
+gust	n. 一阵狂风, 阵风; (情感)迸发, 一阵\nvi. 猛刮
+gut	n. 肠, 内脏; 肚子; (pl.)勇气, 胆量; 直觉; (pl.)实质内容\na. 直觉的, 本能的\nvt. 取出内脏; 毁坏...的内部
+hack	vt. 劈, 砍; 非法侵入(计算机系统); （口）应付, 忍受(常用于否定)\nvi. 劈, 砍; 干咳; 非法侵入计算机系统\nn. 劈, 砍; (计算机)非法侵入; 窍门, 妙招; 雇佣文人, 平庸作者; （美口）出租车, 出租车司机; 出租马, 出租马车
+half-time	n. (比赛)中场休息, 半场\na. 半工半薪的\n[经] 半日薪, 半工半薪
+hallmark	n. 特点, 标志, 特征; (金银的)纯度印记\nvt. 打上纯度印记
+hamburger	n. 汉堡包; 牛肉饼, 碎牛肉
+handover	n. 移交, 交接, 交还\n[计] 转移, 转换
+hands-on	a. 亲身实践的, 动手的; 亲力亲为的\n[计] 动手上机, 实际训练
+haphazard	a. 无计划的, 随意的, 杂乱的, 偶然的\nadv. 随意地, 偶然地\nn. 偶然性, 偶然事件
+hard core	n. 中坚分子, 骨干, 核心; (筑路用的)碎石垫层\na. 硬核的, 铁杆的, 极端的\n[计] 核心硬件
+hard-hitting	a. 尖锐的, 直言不讳的, 强有力的; 用力打击的
+hard-line	a. 强硬路线的, 立场强硬的
+hard-working	a. 努力工作的, 勤奋的, 勤劳的
+hardy	a. 能吃苦耐劳的, 强壮的; (植物)耐寒的; 勇敢的, 大胆的
+hash	n. 剁碎的食物, 杂烩; 一团糟; 大麻(=hashish); 井号(#); 哈希值, 散列; 复述\nvt. 切碎, 搞糟; 反复讨论(hash out)
+hassle	n. 麻烦, 困难; 争论, 争吵\nvt. 烦扰, 纠缠\nvi. 争论
+hats	n. 帽子(hat的复数)
+hawker	n. 叫卖小贩, 沿街叫卖者; 放鹰狩猎者, 驯鹰人\n[经] 推车叫卖小贩
+header	n. (足球)头球; 页眉, 标头; 头朝下的跳水或跌倒; 收割台; 顶梁\n[计] 页眉, 数据头, 电子邮件头
+heady	a. 令人兴奋的, 令人陶醉的; (酒等)易醉人的; 鲁莽的, 冲动的
+hectic	a. 忙乱的, 繁忙的, 紧张的; (因病)潮热的\nn. 潮热, 脸红
+herculean	a. 艰巨的, 费力的; 力大无比的, 魁梧有力的
+herder	n. 牧人, 牧民
+heroine	n. 女英雄, 女主角, 巾帼英雄
+hiccup	n. 打嗝; 小问题, 暂时的困难\nv. 打嗝
+higher	a. 更高的, 较高的(high的比较级); 高等的, 高级的\nadv. 更高地\n[经] 上扬
+hilarious	a. 极其滑稽的, 引人发笑的; 欢闹的
+hip	n. 髋部, 臀部; 蔷薇果; (屋顶的)斜脊\na. （口）时髦的, 赶潮流的; 熟悉内情的\nvt. （口）使了解; 给(屋顶)造斜脊\ninterj. 喝彩声
+Hispanic	a. 西班牙裔的, 拉丁美洲裔的; 西班牙的\nn. 西班牙裔人, 拉美裔人
+hit	n. 打击, 击中; 成功而风行一时的事物, 热门(歌曲、作品); (网页)点击, (搜索)结果; (棒球)安打\nvt. 打, 打中, 碰撞, 袭击; 达到; 偶然碰上, 突然想到\nvi. 打, 打中, 碰撞; 袭击\n[计] 击中, 找到
+hitch	n. 故障, 障碍; 猛拉; 索结, 结扣; （口）服役期\nvt. 系住, 套住, 拴; 猛拉; 搭(便车)\nvi. 搭便车; 被钩住; 蹒跚
+Hm	interj. 嗯, 哼(表示犹豫、思考或怀疑)\n[医] 显性远视
+hob	n. (炉灶的)灶面, 炉盘; 炉边铁架; 滚刀\n[机] 滚齿刀
+hog	n. 猪, 阉猪; 贪婪的人\nvt. 独占, 霸占\nv. (使)拱起
+hold-up	n. 延误, 耽搁, 交通堵塞; 持枪抢劫\n[化] 塔藏量, 滞留量
+home office	n. 家庭办公室, 在家办公; 总部, 总公司; (英国)内政部(Home Office)\n[计] 家庭办公
+homely	a. 家常的, 朴实无华的, 舒适的; (美)相貌平平的, 不好看的
+HON	abbr. 尊敬的(Honourable); 名誉的(Honorary)\n[化] δ-羟基-γ-氧代正缬氨酸
+hood	n. 兜帽, 头巾; (美)汽车引擎盖; 罩, 盖; （口）街区, 社区; （口）流氓\nvt. 罩上, 覆盖
+hooked	a. 着迷的, 上瘾的; 钩状的, 有钩的
+hooker	n. （口）妓女; (橄榄球)钩球队员; 用钩子的人; 渔船
+horny	a. （口）性欲旺盛的, 好色的; 角质的, 似角的, 长老茧的\n[医] 角性的
+hospice	n. 临终关怀医院, 安宁疗护所; 旅客招待所, 收容所
+hotdog	n. 热狗\nvi. （口）卖弄, 炫耀技巧
+howler	n. 愚蠢可笑的错误; 吼猴; 咆哮者, 号哭的人\n[电] 啸鸣电路
+hrt	abbr. 激素替代疗法(hormone replacement therapy)
+human race	n. 人类
+hunk	n. 大块, 厚片; （口）健壮性感的男子, 猛男
+husky	n. 哈士奇, 爱斯基摩犬; 强壮结实的人\na. (声音)沙哑的; 强壮的, 魁梧的; 有壳的
+hybrid	n. 杂交种, 混血儿, 混合物; 混合动力汽车\na. 混合的, 杂交的, 混合语的
+id	n. (心理学)本我, 本能冲动; 身份证明, 身份证件(=ID)\n[计] 识别, 标识符
+ideas	n. 想法, 主意, 观念(idea的复数)
+imaginative	a. 富有想象力的, 有创造力的; 想象的, 虚构的
+imagery	n. 意象, 形象化的描述, 比喻; 图像, 影像; 雕像\n[化] 成像
+immaterial	a. 无关紧要的, 不重要的; 非物质的, 无形的, 精神的\n[法] 非实质的
+impressed	a. 印象深刻的, 钦佩的, 赞赏的; 受感动的; (电压、电流等)外加的
+in exchange	作为交换, 作为回报
+in general	一般来说, 总的来说, 通常; 大体上
+incentive	n. 激励, 刺激, 奖励, 动机\na. 激励的
+inconsequential	a. 无关紧要的, 不重要的; 不合逻辑的
+incredible	a. 难以置信的; 极好的, 惊人的, 了不起的
+inexorable	a. 不可阻挡的, 无法改变的; 无情的, 冷酷的
+infidelity	n. (婚姻或恋爱中的)不忠, 出轨, 通奸; 背信; 无宗教信仰
+inflatable	a. 可充气的, 可膨胀的\nn. 充气物品, 充气艇
+informed	a. 有根据的, 明智的; 见多识广的, 消息灵通的
+inmate	n. 囚犯, (监狱、精神病院等的)被收容者; 同住者
+insecure	a. 缺乏自信的, 没有安全感的; 不安全的, 不牢靠的, 不稳定的
+insensitive	a. 不体谅他人的, 麻木不仁的; 感觉迟钝的, 对...不敏感的\n[医] 感觉迟钝的
+instant	a. 立即的, 即时的; 速溶的, 即食的; 紧急的\nn. 瞬间, 立即; 速溶饮料
+institutions	n. 机构, 制度, 惯例(institution的复数)
+intercourse	n. 性交; (人与人、国家之间的)交往, 交流
+intestine	n. 肠\na. 内部的, 国内的
+ire	n. 忿怒, 愤怒
+it	pron. 它; 这, 那(指物、事或情况); (用作形式主语或形式宾语)\nabbr. 信息技术(IT, information technology)
+jab	v. 刺, 戳, 猛击\nn. 刺, 戳, 猛击; （口）打针, 注射
+jerk	n. 猛拉, 急动, 抽搐; （口）蠢货, 混蛋; 牛肉干\nvt. 猛拉\nvi. 急动, 痉挛
+jet	n. 喷气式飞机; 喷射, 喷流, 喷嘴; 煤玉\nv. 喷射, 射出; 乘喷气式飞机\na. 乌黑发亮的
+Jew	n. 犹太人, 犹太教徒
+jigsaw	n. 拼图玩具; 线锯; 错综复杂的问题\nvt. 用线锯锯
+jihad	n. 圣战, 吉哈德; (为信仰或主张进行的)斗争, 运动
+Jnr	abbr. (=Junior)小, 二世(父子同名时用于儿子姓名后)
+jovial	a. 快活的, 高兴的, 愉快的
+joyriding	n. 偷车兜风, 驾车兜风
+judgment	n. 判断, 判断力, 看法, 意见; 判决, 裁判, 判决书\n[医] 判断
+juggernaut	n. 不可阻挡的强大力量, 庞然大物; (英)重型卡车; 世界主宰
+juggle	vt. 同时应付, 兼顾; 耍(球等), 玩杂耍; 篡改, 歪曲\nvi. 玩杂耍, 行骗\nn. 杂耍, 欺骗
+jumper	n. (英)套头毛衣; (美)无袖连衣裙; 跳跃者, 跳高运动员\n[计] 跳线, 跳接器
+juncture	n. (重要)时刻, 关头; 接合处, 连接, 接缝
+keynote	n. 主旨, 基调; 主题演讲; 主音\nvt. 定基调, 作主题演讲
+kick-off	n. (足球)开球; 开始, 开端
+kickback	n. 回扣, 贿赂; 反冲, 反弹; 强烈反应
+kilo	n. 千克, 公斤\n[计] 千
+kiwi	n. 猕猴桃; 几维鸟, 鹬鸵; （口）新西兰人
+knock-on	a. 连锁的, 间接的\nn. 连锁反应; (橄榄球)击球向前, 漏球
+lame	a. 跛的, 瘸的, (肢体)僵痛的; (借口等)站不住脚的, 蹩脚的; （口）差劲的, 无聊的\nn. (盔甲的)金属薄片\nvt. 使跛, 使残废\nvi. 变跛
+lamp	n. 灯\nvt. 照亮
+landslide	n. 山崩, 滑坡; (选举中的)压倒性胜利\n[化] 滑坡
+lap	n. (坐着时的)大腿部, 膝上; (跑道的)一圈; 下摆\nvi. 舔, 轻拍, 重叠\nvt. 舔, 拍打, 包围, 使重叠
+laptop	n. 笔记本电脑, 便携式电脑\na. 膝上型的
+lavatory	n. 厕所, 洗手间, 盥洗室
+leading article	n. (英)社论; (报刊的)头条文章\n[经] 招徕顾客的特价商品
+leery	a. 谨慎的, 怀疑的, 提防的
+legacy	n. 遗产, 遗赠物; 遗留问题, 留下的影响, 遗留下来的东西\na. (系统等)遗留的, 旧版的\n[经] 遗产, 遗赠物
+lieu	n. 代替（用于in lieu of）
+limbo	n. 不确定状态, 悬而未决; 过渡阶段; 地狱边缘; 被遗忘的境地; 林波舞\n[法] 监狱, 拘禁
+limelight	n. 公众注意的中心, 众人瞩目; 石灰光, 石灰光灯\nvt. 使受到注目, 使显露头角
+litany	n. 一长串(抱怨、问题等), 冗长的陈述; 连祷, 启应祈祷
+lectern	n. 讲台, 讲桌; (教堂的)诵经台
+leeway	n. 余地, 回旋空间, 自由度; 可容许的误差; (船的)风压差, 风压角
+launder	vt. 洗(黑钱), 洗白; 洗熨(衣物); 粉饰, 美化\nn. 流水槽
+leggings	n. 紧身裤, 打底裤; 护腿, 绑腿
+linesman	n. 边线裁判员, 巡边员; (电力、电话)线路工
+locker room	n. 更衣室
+levee	n. 堤坝, 大堤; (君主的)早朝, 接见会\nvt. 为...筑堤
+life expectancy	n. 预期寿命, 平均寿命\n[计] 预期使用寿命
+lint	n. (衣物上的)绒毛, 线头, 棉绒; 皮棉; (敷伤口的)软麻布\n[医] 绒布(外科用布)
+livid	a. 狂怒的, 大怒的; (脸色)铁青的, 青紫的; 苍白的\n[医] 青紫的
+loo	n. (英)（口）厕所, 洗手间; 卢牌戏
+loophole	n. (法律等的)漏洞, 空子; 枪眼, 射孔; 小窗, 换气孔
+lore	n. 传说, 传统知识; (某领域的)学问, 知识
+lot	n. 许多, 大量(a lot); 一批, 一组(拍卖品); 一块地, 场地; 签, 抽签; 命运, 运气; 份额\nvt. 划分, 分配\nvi. 抽签, 抓阄
+lousy	a. （口）糟糕的, 差劲的, 讨厌的; （口）充斥着...的(lousy with); 多虱的
+lovely	a. 可爱的, 美丽的; 令人愉快的, 极好的
+lurch	n. 突然倾斜, 蹒跚; 困境(用于leave sb in the lurch)\nvi. 突然倾斜, 蹒跚而行, 东倒西歪地走
+lurid	a. 耸人听闻的, 骇人听闻的; 俗艳的, 色彩刺眼的; (火光)红得刺眼的; 苍白的
+MA	abbr. 文学硕士(Master of Arts); 马萨诸塞州(Massachusetts)\nn. （口）妈\n[计] 存储器地址, 多路存取
+macho	a. 大男子气概的, 男子汉的\nn. 大男子主义者
+maggot	n. 蛆\n[医] 蛆
+mall	n. 购物中心, 商场; 林荫路, 林荫步道
+man date	n. （口）两个男人之间的(非恋爱)约会
+mandate	n. 授权, 委托; 命令, 指令; 委任统治, 托管\nvt. 强制要求, 规定; 授权; 委托管理
+mandatory	a. 强制的, 义务的, 法定的; 托管的; 命令的\nn. 受托者, 受托国
+marine	n. 海军陆战队士兵; 舰队, (一国的)船舶; 海景画\na. 海的, 海洋的, 海产的; 船舶的, 海运的, 航海的
+marginally	adv. 稍微, 略微; 在边缘, 勉强; 在页边
+mascara	n. 睫毛膏\nvt. 涂睫毛膏
+mantle	n. 衣钵, 职责, 责任; 斗篷, 披风; 覆盖物, 罩; (地球的)地幔; (煤气灯的)纱罩\nvt. 覆盖, 笼罩\nvi. 覆盖; 脸红
+long-haul	a. 长途的, 长距离的; 长期的\n[计] 长途线
+look after	照顾, 照料, 关心, 照看
+lump sum	n. 一次性付款, 总额
+madly	adv. 疯狂地, 发狂地; 极其, 非常(如madly in love); 愚蠢地
+malaise	n. 萎靡不振, 低迷; 不舒服, 不适; 心神不安\n[医] 不适, 欠爽
+marketer	n. 营销人员, 市场营销商; 在市场买卖的人, 市场商人
+mayhem	n. 大混乱, 骚乱; 蓄意破坏; (法律)故意伤害罪, 重伤罪\n[医] 伤残, 残废
+MD	abbr. 医学博士(Doctor of Medicine); 总经理, 常务董事(managing director); 马里兰州(Maryland)
+mean	vt. 意思是, 意味着; 打算, 意欲; 预定\nvi. 有意义, 用意\na. 刻薄的, 卑鄙的; 吝啬的; 低劣的, 简陋的; 平均的, 中间的; （口）高超的, 出色的\nn. 平均数, 平均值; 中间, 中庸
+measly	a. （口）少得可怜的, 微不足道的; 患麻疹的\n[医] 米珠的, 含囊尾蚴的
+mechanically	adv. 机械地, 用机器; 呆板地, 无意识地; 在机械方面, 在力学上
+medic	n. （口）医生, 医科学生; 医护兵; 苜蓿属植物
+mellow	a. 柔和的, 圆润的; (酒)醇香的; (水果)熟透的, 成熟的; 老练的; 悠闲放松的, 心平气和的\nv. (使)变得柔和, (使)成熟, (使)老练
+MEP	abbr. 欧洲议会议员\n[化] 最低能量途径
+mercurial	a. 反复无常的, 善变的; 机智的, 活泼的; 水银的, 含汞的; 水星的\nn. 汞剂
+MG	abbr. 毫克(mg); 机枪(machine gun); 重症肌无力(myasthenia gravis)\n[化] 镁(Mg); 微粒剂
+mike	n. （口）麦克风, 话筒\nvt. 给…装麦克风\nvi. （英俚）偷懒
+militant	a. 激进的, 好战的, 富于战斗性的\nn. 激进分子, 好战分子
+mills	n. 工厂, 磨坊, 磨粉机（mill的复数）
+min	abbr. 分钟(minute); 最小值, 最低限度(minimum); 部长(Minister); 部(Ministry)
+minuscule	a. 极小的, 微小的; 小写字体的\nn. 小写字母, 小书写体
+mien	n. 风采, 神态, 态度, 外表
+mate	n. (英)（口）朋友, 伙伴, 老兄; 配偶; 同事, 助手; (商船的)大副; (象棋)将死\nvt. 使交配, 使配对; (象棋)将死\nvi. 交配; 紧密配合
+ML	abbr. 毫升(ml); 机器学习(machine learning); 法学硕士; 摩托艇, 汽艇\n[医] 毫升
+molest	vt. 猥亵, 性骚扰, 调戏; 骚扰, 妨碍, 干扰\n[法] 调戏, 作弄, 恶意干涉
+mortification	n. 羞辱, 难堪; 苦修, 禁欲\n[医] 坏疽
+mortify	vt. 使羞愧, 使难堪; 抑制(情欲), 苦修\nvi. 禁欲, 苦修
+motor car	n. 汽车, 机动车
+MS	abbr. 手稿(manuscript); 多发性硬化(multiple sclerosis); 理科硕士(Master of Science); 微软公司(Microsoft); 密西西比州(Mississippi)\n[计] 毫秒, 主存储器
+mum	n. (英)（口）妈妈; 菊花\na. 沉默的, 不说话的\nvi. 演哑剧\ninterj. 别说话, 嘘
+mundane	a. 平凡的, 平淡的, 单调乏味的; 世俗的, 现世的
+nasty	a. 令人厌恶的, 讨厌的; 恶劣的, 险恶的; 刻薄的, 恶毒的; (伤病等)严重的; 下流的, 污秽的\nn. （口）讨厌的人(或物)
+natural	a. 自然的, 天然的; 自然界的; 天生的, 本能的; 正常的, 自然而然的; (音乐)本位的\nn. 天生的能手; (音乐)本位音, 本位号
+naturalist	n. 博物学家, 自然科学家; (文学、艺术的)自然主义者
+mobile	a. 移动的, 可移动的, 机动的; 流动的; (面部表情)多变的, 易变的\nn. (英)手机; 活动雕塑
+muddle	n. 混乱, 糊涂, 困惑\nvt. 弄乱, 搞糟; 使糊涂, 使迷惑; 混合, (调酒时)捣碎\nvi. 胡乱应付(muddle through)
+nectar	n. 花蜜; 甘露, 美味饮料; 果汁; (神话中的)神酒
+nemesis	n. 克星, 宿敌, 劲敌; 报应, 天罚; 给与惩罚的人; (Nemesis)复仇女神
+neophyte	n. 新手, 初学者; 新入教者, 新信徒
+networking	n. 建立人脉, 社交联络\n[计] 联网, 建网
+next to	prep. 紧挨着, 在…旁边, 仅次于\nadv. 几乎
+niche	n. 合适的位置, 适合的工作; 细分市场, 小众市场; 生态位; 壁龛\na. 小众的, 针对特定市场的\nvt. 放入壁龛
+nonentity	n. 无足轻重的人(或物), 小人物, 不存在, 虚无
+non-stop	a. 不停的, 直达的, 连续的\nadv. 不停地
+nudge	vt. 用肘轻推, 轻轻推动; 劝说, 鼓励; 接近, 逼近(某数值)\nvi. 轻推, 慢慢挤\nn. 轻推, 推动; 提醒, 劝说
+nursing home	n. 养老院, 疗养院, 私人医院
+nutty	a. 有坚果味的, 多坚果的, （口）古怪的, 疯癫的
+oafishness	n. 粗笨, 愚蠢, 粗鲁
+obscene	a. 淫秽的, 猥亵的; 令人厌恶的, 可憎的; (数额)过分的, 离谱的\n[法] 猥亵的, 污秽的
+obsession	n. 痴迷, 着迷, 执念, 困扰\n[医] 强迫观念
+notebook	n. 笔记本, 笔记本电脑, 手册, 期票簿
+outgoing	a. 外向的, 爱交际的; 即将离任的; 发出的, 向外的, 离开的\nn. 开支, 支出(常用复数)
+old fashioned	a. 老式的, 过时的, 守旧的\nn. 古典鸡尾酒
+old man	n. 老人, 老头; （口）父亲, 老爸; （口）丈夫; （口）老板
+Open University	n. （英国）开放大学
+Olympic	a. 奥运会的, 奥林匹克的; 奥林匹亚的, 奥林匹斯山的
+online	a. 在线的, 联网的, 网上的\nadv. 在线, 在网上\n[计] 联机
+ohp	abbr. 投影仪(overhead projector); 高压氧(oxygen at high pressure)
+orchestrate	vt. 精心策划, 组织安排; 把…编成管弦乐曲
+orientation	n. 方向, 定位; 倾向, 取向; 适应; (新生或新员工的)入门培训, 情况介绍\n[计] 方向
+outfit	n. 全套服装, 装束; 全套装备, 用具; （口）团体, 机构, 公司\nvt. 配备, 装备
+outlet	n. 出口, 出路; (情感的)发泄途径; 经销店, 销售点; 市场; (美)电源插座\n[医] 出口
+outrage	n. 愤怒, 义愤; 暴行, 骇人听闻的事\nvt. 激怒, 使义愤填膺; 违反(原则等)
+outrageous	a. 骇人听闻的, 令人震惊的, 无法容忍的; 离谱的, 荒唐的; 极不寻常的
+osprey	n. 鹗, 鱼鹰
+Odyssey	n. 长途冒险旅行, 漫长的历程; (Odyssey)《奥德赛》(古希腊史诗)
+outlandish	a. 古怪的, 奇异的, 离奇的, 怪诞的
+overriding	a. 最重要的, 首要的, 压倒一切的\n[医] (骨折端)重叠
+oversee	vt. 监督, 监管, 管理; 俯瞰
+overrule	vt. 驳回, 否决, 推翻; 支配, 压倒
+overture	n. 序曲, 前奏曲; (友好的)主动表示, 提议; 开端\nvt. 提议; 为…奏序曲
+ozone	n. 臭氧; （口）清新空气\n[化] 臭氧
+PE	abbr. 体育, 体育课(physical education); 私募股权(private equity)\n[计] 相位编码\n[化] 磷脂酰乙醇胺
+PC	abbr. 个人电脑(personal computer); 政治正确的(politically correct); (英)警员(police constable)\n[计] 个人计算机, 程序计数器, 光电导体, 伪码
+pamper	vt. 娇惯, 纵容, 宠爱; 悉心照料
+panache	n. 神气十足, 潇洒自信, 派头; (头盔上的)羽饰
+pandemonium	n. 大混乱, 一片喧嚣, 乌烟瘴气; 地狱, 魔窟
+pale	a. 苍白的, 灰白的; 浅色的, 暗淡的; 无力的\nvi. 变苍白; 相形见绌, 失色\nvt. 使变苍白\nn. 栅栏, 界线, 范围
+patronize	vt. 以高人一等的态度对待, 屈尊俯就; 光顾, 惠顾; 资助, 赞助
+party line	n. (政党的)路线, 官方立场; (电话)合用线
+pad	n. 垫, 衬垫, 护垫; 便笺本, 便签簿; 印台; 发射台, 停机坪; 爪垫, 肉垫; （口）住所\nvt. 填塞, 加衬垫; 拉长, 虚报(账目)\nvi. 放轻脚步走\n[计] 焊盘, 焊接点
+pence	n. 便士(penny的复数)
+pennies	n. 便士; (美、加)一分硬币(penny的复数)
+pentagon	n. 五边形, 五角形; (the Pentagon)五角大楼(美国国防部)
+perk	n. (工作的)额外待遇, 津贴, 好处\nvi. 振作, 活跃起来; （口）(咖啡)滤煮\nvt. 使振作; 竖起(耳朵、头等); （口）煮(咖啡)
+phenomenal	a. 非凡的, 惊人的, 了不起的; (哲)现象的, 能知觉的
+phenomenally	adv. 惊人地, 非凡地, 极其
+physically	adv. 身体上, 体力上; 实际上; 按自然规律, 物质上
+physicist	n. 物理学家
+phosphorus	n. 磷; 磷光体\n[化] 磷P
+pickup	n. 小卡车, 皮卡; 接人, 收取; 好转, 回升; 加速(能力); 搭车者; （口）偶然结识的人\na. 临时拼凑的\n[电] 拾音器
+pinkie	n. 小手指, 小拇指
+pip	n. (水果的)籽, 核; (骰子、纸牌的)点; 报时信号; (肩章上的)星; (雷达屏上的)光点; （英口）不快, 烦恼; 禽舌喉炎\nvt. （口）以微弱优势击败; (雏鸟)啄破(蛋壳)\nvi. 破壳而出; 唧唧叫
+pissed	a. (美, 粗)恼火的, 生气的; (英, 粗)喝醉的
+pitch	n. (英)球场; 音高; 程度, 顶点; 推销说辞; 投掷, 投球; 倾斜, 坡度; (船、飞机的)颠簸; (街头小贩的)摊位; 沥青; 螺距, 节距\nvt. 投, 掷; 搭(帐篷); 推销; 为…定调; 定位于; 用沥青涂\nvi. 倾斜, 颠簸; 跌倒, 向前倾跌\n[计] 孔距
+pitiful	a. 可怜的, 令人同情的; 可鄙的, 差劲的
+pictures	n. 图画, 照片(picture的复数); (the pictures)(英)电影院, 电影
+placebo	n. 安慰剂; 安慰的话\n[医] 安慰剂, 无效对照剂
+plc	abbr. (英)股份有限公司(public limited company)\n[计] 可编程逻辑控制器
+plaque	n. 匾, 饰板, 纪念牌; 牙菌斑; (动脉)斑块
+platonic	a. (爱情、友谊)柏拉图式的, 纯精神的; 柏拉图哲学的; 空谈的, 不切实际的
+plummet	vi. 暴跌, 骤降; 垂直落下\nn. 铅锤, 测深锤
+PMS	abbr. 经前(期)综合征(premenstrual syndrome)\n[计] 过程监控系统, 计划管理系统\n[医] 孕马血清激素
+pointless	a. 无意义的, 无目的的, 徒劳的; 不尖的, 钝的
+polaroid	n. 宝丽来相机, 拍立得照片; 偏振片\n[化] 偏振片
+POO	n. （口）便便, 屎\nv. （口）拉屎\nabbr. 邮政汇票(post office order)
+possessive	a. 占有欲强的, 独占的; 所有格的\nn. 所有格
+post-mortem	n. 验尸, 尸体解剖; 事后分析, 事后检讨\na. 死后的; 事后的\nadv. 死后
+posting	n. (网上的)帖子; 委派, 派驻; 职位\n[经] 过账
+potter	n. 陶工, 制陶工人\nvi. (英)闲逛, 慢悠悠地做事
+pragmatic	a. 务实的, 讲究实际的; 实用主义的; 语用(学)的
+pre-empt	vt. 先发制人, 抢先行动(以阻止); 取代; 先占, 先取得\nvi. (桥牌)先发制人地叫牌
+preempt	vt. 先发制人, 抢先行动(以阻止); 取代; 先占, 先取得\nvi. (桥牌)先发制人地叫牌
+presentation	n. 报告, 演示, 展示; 介绍, 陈述; 呈现方式; 赠送, 授予\n[计] 简报
+pristine	a. 崭新的, 完好如初的; 纯净的, 未受污染的; 原始的, 原来的
+pro	n. 职业选手, 专业人士, 行家; 赞成的理由, 赞成者\na. 职业的\nprep. 赞成\nadv. 赞成地
+probation	n. 缓刑; 试用(期), 见习; 察看
+profile	n. 简介, 概况; 侧面像, 轮廓; 知名度, 形象; (用户)资料, 个人主页\nvt. 简要介绍, 写…的简介; 描绘…的轮廓; 对…进行特征分析\n[计] 配置文件; 剖面图
+promiscuous	a. (性关系)滥交的, 随便的; 杂乱的, 混杂的
+promotional	a. 促销的, 宣传推广的; 晋升的
+prosecution	n. 起诉, 检举; (the prosecution)控方, 检察方; 执行, 从事
+prosecutor	n. 检察官, 公诉人, 起诉人; 原告
+prospect	n. 前景, 希望, 可能性; 展望; 景色; 潜在客户, 有望成功的人\nvt. 勘探\nvi. 勘探, 找矿
+protean	a. 千变万化的, 多变的; (海神)普罗透斯的
+preoccupation	n. 全神贯注, 入神; 关注的事, 心事; 先入之见
+projector	n. 投影仪, 放映机, 幻灯机; 探照灯; 发射器; 计划人\n[计] 投影仪
+PS	abbr. 附言, 又及(postscript)\n[计] 电源, 图像系统\n[化] 磷脂酰丝氨酸
+psychic	a. 通灵的, 有特异功能的, 超自然的; 精神的, 心灵的\nn. 通灵者, 灵媒, 巫师
+psycho	n. （口）疯子, 精神变态者, 精神病患者\na. （口）疯狂的, 精神变态的
+PT	abbr. 体育锻炼(physical training); 物理治疗(physical therapy); 兼职(part-time); 太平洋时间(Pacific Time); 点, 磅(point)\n[医] 铂(Pt)
+publicist	n. 公关人员, 宣传人员, 广告员; 政治评论家; 国际法学家
+publicly	adv. 公开地, 当众, 公然地; 由政府出资地, 以公众名义
+punk	n. 朋克摇滚, 朋克族; （口）小流氓, 小阿飞, 废物\na. 朋克的; （口）劣质的, 无用的
+punter	n. 赌客, 赌徒; （英口）顾客, 主顾; 撑船者; 踢悬空球者
+purse	n. 钱包, （美）女用手提包, 资金, 奖金\nv. 撅起(嘴), 皱起
+pylon	n. 电缆塔, 高压电线铁塔, 标塔, 路标塔\n[医] 暂用假肢
+quarter-final	n. 四分之一决赛\na. 四分之一决赛的
+quirky	a. 古怪的, 离奇的, 奇特的, 别出心裁的
+racy	a. 有点色情的, 下流的, 刺激的; 生动的, 活泼的; 为竞赛设计的
+ram	n. 公羊, 撞锤; 随机存取存储器(RAM)\nvt. 猛撞, 塞进, 反复灌输\nvi. 猛击, 撞
+ranger	n. 护林员, 公园管理员; 突击队员, 骑警; 漫游者
+rap	n. 说唱乐; 轻敲, 拍击; 责备, 批评; （口）罪责, 刑事指控; 丝毫(用于否定)\nvt. 轻敲; 厉声说出; 斥责\nvi. 敲击; 表演说唱; （口）交谈
+rape	n. 强奸, 强暴; 油菜, 芸苔; 掠夺; 葡萄渣\nvt. 强奸, 强暴; 掠夺
+rapper	n. 说唱歌手, 说唱艺人; 敲门人, 门环
+raunchy	a. 色情的, 淫秽的, 下流的; （美口）邋遢的, 肮脏的
+rave	n. 狂欢派对, 锐舞聚会, 热烈赞扬; 狂吼\nv. 热烈赞扬, 胡言乱语, 咆哮, 叫嚷\na. 赞不绝口的
+realize	vt. 意识到, 认识到, 实现, 了解, 使显得逼真, 变卖\nvi. 变卖
+really	adv. 真正地, 确实, 非常, 实际上\nint. 真的吗, 是吗
+reasonably	adv. 合理地, 明智地, 相当地, 适度地
+recital	n. 独奏会, 独唱会, 演奏会; 背诵, 吟诵, 详述\n[法] 叙述, 列举
+recruit	vt. 招募, 招聘, 征募, 吸收(新成员), 补充\nvi. 招募, 招聘\nn. 新兵, 新成员, 新手
+recruitment	n. 招聘, 招募, 征兵\n[医] 募集[现象], 复聪(耳科)
+rectangular	a. 长方形的, 矩形的, 成直角的
+recreate	v. 再现, 重现, 重新创造, 重建; （使）得到休养, 消遣
+recycling	n. 回收利用, 再循环, 再利用
+redundancy	n. 裁员, 被解雇; 多余, 过剩, 冗长, 累赘\n[计] 冗余
+redundant	a. 多余的, 过剩的, 冗长的; （英）被裁减的, 失业的\n[医] 多余的
+refinement	n. 改进, 改良, 精致, 高雅, 精炼\n[医] 精制, 精练
+refurbish	vt. 翻新, 整修, 刷新
+regulator	n. 监管机构, 监管者, 调节器, 校准器\n[化] 调节剂; 调节器
+regulatory	a. 监管的, 管理的, 调节的, 规章的\n[经] 规则的
+regularly	adv. 定期地, 经常地, 有规律地, 有规则地
+relenting	v. 变温和, 心软, 让步, 减弱（relent的现在分词）
+remotely	adv. 远程地, 远距离地; 极小地, 稍微（常用于否定）
+rendition	n. 演唱, 演奏, 表演, 演绎; 翻译, 译文; 引渡（嫌犯）
+renovate	vt. 翻新, 整修, 装修, 修复, 更新, 使恢复活力
+renovation	n. 翻新, 整修, 装修, 修复, 革新\n[化] 改建
+rep	n. （口）代表, 销售代表, 推销员; （健身）重复次数; 名声; 棱纹平布
+Rep.	abbr. 众议员（Representative）, 共和党人（Republican）, 共和国（Republic）\n[医] 重复
+repertory	n. 保留剧目轮演, 轮演剧团, 全部剧目; 仓库, 储备
+replicate	vt. 复制, 重复（实验）, 再现\nvi. 自我复制\nn. 复制品, 重复试验\na. 复制的
+reprise	n. 重演, 重奏, 重复\nvt. 重演, 重奏
+reprove	vt. 责备, 责骂, 非难, 指责
+repudiate	vt. 拒绝接受, 否认, 驳斥, 拒付, 拒绝履行\n[经] 拒付(公债,国债等)
+residency	n. 居住, 居住权, 住院医师实习期, 驻留期, 官邸, 住处\n[法] 管辖区
+responsive	a. 反应快的, 积极响应的, 回应的, 应答的, 易感应的
+responsiveness	n. 响应能力, 反应灵敏, 积极回应\n[计] 响应能力
+restive	a. 焦躁不安的, 难以控制的, 倔强的; （马）不肯前进的
+restiveness	n. 焦躁不安, 难以驾驭, 倔强
+retainer	n. 预付聘用费, 定金; （牙齿）保持器; 家臣, 侍从\n[化] 保持器; 定位器
+retiring	a. 腼腆的, 不爱交际的, 内向的; 即将退休的
+retriever	n. 寻回犬, 拾物犬; 取回者
+retro	a. 复古的, 怀旧风格的\nn. 复古风格; 制动火箭
+retroactive	a. 有追溯效力的, 追溯的\n[经] 有追溯效力的
+revamp	vt. 改进, 翻新, 改造, 修改\nn. 改进, 翻新\n[经] 整修, 修改
+revolting	a. 令人作呕的, 令人厌恶的, 极讨厌的; 叛乱的, 造反的
+revolutionize	vt. 彻底改革, 使发生革命性变化, 使革命化
+rewarding	a. 值得做的, 有意义的, 令人满足的, 有益的, 有报酬的
+rhino	n. 犀牛; （英俚, 旧）钱
+riddled	a. 布满的, 充斥的, 千疮百孔的\nv. 把...打得满是窟窿（riddle的过去分词）
+rift	n. 裂痕, 不和, 分歧, 裂缝, 裂口\nvi. 裂开\nvt. 使分开
+rip-off	n. （口）敲竹杠, 宰人, 要价过高的东西; 剽窃品, 仿冒品; 偷窃
+rivers	n. 河, 江, 河流（river的复数）
+roach	n. （美口）蟑螂; 斜齿鳊; （俚）大麻烟蒂
+rosy	a. 玫瑰色的, 粉红的, 红润的; 乐观的, 美好的
+rows	n. 排, 行（row的复数）; 争吵
+royalty	n. 王室成员, 皇族, 王权; 版税, 专利权使用费\n[经] 特许权, 使用费
+sack	n. 麻袋, 袋子, 解雇, 洗劫\nvt. 解雇, 开除, 把...装入袋, 洗劫
+sacking	n. 解雇, 开除; 洗劫, 劫掠; 麻袋布, 袋布
+safari	n. 游猎, 野生动物观赏之旅, 狩猎旅行, 旅行队
+salvo	n. 齐射, 齐鸣, 一连串（攻击等）, 一阵; 保留条款, 托辞
+sapience	n. 智慧, 睿智, 聪明
+sapient	a. 有智慧的, 聪明的, 有见识的
+sat.	abbr. 星期六（Saturday）\n[医] 饱和的
+savvy	a. 精明的, 懂行的, 有见识的\nn. 实际知识, 悟性, 精明\nv. （口）懂得, 理解
+saying	n. 谚语, 格言, 俗话, 言论, 说
+scary	a. 可怕的, 吓人的, 恐怖的; 胆小的, 容易受惊的
+scathing	a. 严厉的, 尖刻的, 刻薄的; 伤害的
+scorer	n. 得分者, 射手, 进球者; 记分员
+Scotch	n. 苏格兰威士忌, 苏格兰人, 苏格兰语\na. 苏格兰的\nvt. 制止, 粉碎, 刻痕于
+scout	n. 侦察员, 童子军, 星探, 球探, 侦察\nvt. 侦察, 物色, 寻找, 发现\nvi. 侦察, 搜寻
+script	n. 剧本, 脚本, 讲稿, 手迹, 手写体, 文字(体系)\nvt. 编写剧本, 精心安排\n[计] 脚本
+scupper	vt. （英口）破坏, 使泡汤; 凿沉(船)\nn. 甲板排水孔, 泄水口
+security guard	n. 保安, 保安人员, 警卫
+seedy	a. 破旧肮脏的, 声名狼藉的, 下流的; 多籽的
+self-conscious	a. 难为情的, 不自在的, 忸怩的; 有自我意识的
+self-contained	a. 独立的, 自给自足的, 设施齐全的, 完备的; 沉默寡言的
+sell-off	n. 抛售, 变卖（资产等）, 出售; (证券的)跌价
+semi	n. （英口）半独立式住宅; （美）半挂卡车; 半决赛\npref. 半
+seminal	a. 开创性的, 影响深远的; 精液的, 种子的, 生殖的
+sensational	a. 轰动的, 耸人听闻的, 哗众取宠的, （口）极好的
+senseless	a. 无意义的, 愚蠢的, 毫无道理的; 不省人事的, 无感觉的
+sensible	a. 明智的, 合情理的, 实用的; 意识到的\n[医] 可感觉的
+separately	adv. 分别地, 分开地, 单独地, 各自地\n[计] 分离地
+set piece	n. （足球等）定位球; (文艺作品中)精心安排的场面, 程式化的作品; 精心策划的行动
+shambles	n. 混乱, 一团糟, 废墟; 屠宰场
+share	n. 份额, 一份, 股份, 参与\nvt. 分享, 共有, 分担, 均分, 分配\nvi. 分享\n[计] 共享
+shifting	a. 变化的, 不断变动的, 移动的\nn. 移动, 转移, 变换\n[计] 移位, 移位操作
+shingle	n. 木瓦, 屋顶板, (海滩上的)卵石, 墙面板, 小招牌\nvt. 用木瓦盖
+showcase	n. 展示(的机会), 展示平台, 陈列柜\nvt. 展示, 展现
+sighting	n. 看见, 目击, 发现; 瞄准, 照准
+sire	n. (种畜的)父畜, 种公畜; 陛下(古)\nvt. 当...的父亲, 生(子), 繁殖
+sizes	n. 尺寸, 大小, 尺码（size的复数）
+skinhead	n. 光头党(成员), 剃光头的青年
+skipping	n. (英)跳绳; 跳跃, 跳过\nv. skip的现在分词
+sleazy	a. 低俗的, 下流的, 肮脏破旧的, 不正派的; (布料)质地薄的
+slew	n. 大量, 许多; 回转, 扭转\nvt. 使旋转, 使侧滑\nvi. 回转, 侧滑, 猛拐\nslay的过去式
+slop	n. 泔水, 污水, 残羹剩饭, 稀糊状食物, 泥浆; 无聊的感伤作品, 煽情的东西\nvi. 溅出, 溢出, 踏着泥泞前进\nvt. 使溢出, 使溅出, 弄脏; 用泔水喂(猪)
+sloppy	a. 马虎的, 草率的, 邋遢的, (衣服)宽松的, 稀的, 泥泞的, 过于伤感的
+shoddy	a. 劣质的, 粗制滥造的, 以次充好的, 卑劣的\nn. 软再生毛, 赝品
+snide	a. 讽刺挖苦的, 含沙射影的, 卑鄙的\nn. 赝品, 假珠宝
+so that	conj. 以便, 为了, 使得; 所以, 因此
+sobering	a. 令人警醒的, 发人深省的, 使人清醒的\nv. 使清醒(sober的ing形式), 使冷静
+socks	n. 短袜, 袜子（sock的复数）
+sooner	adv. 更早, 更快(soon的比较级); 宁愿(would sooner)\nn. (美)抢先占地者
+soundtrack	n. 电影配乐, 原声音乐, 声带, 声迹
+sophistication	n. 老练, 世故, 高雅, 精致, 复杂(性), 精密, 先进性; 诡辩\n[医] 掺假
+southern	a. 南方的, 南部的, 向南的, 来自南方的\nn. 南方人
+southwards	adv. 向南, 往南
+spinal	a. 脊柱的, 脊髓的, 脊骨的; 棘状突起的\n[医] 脊柱的
+sports	n. 体育运动（sport的复数）; (英)运动会\na. 运动的, 体育的, 适于运动的
+spotter	n. 观察员, 搜寻者, (火车、飞机等的)观察爱好者, 着弹点观察员; (健身)保护者; 私家侦探
+spree	n. 一阵狂热(的活动), (购物等)一阵疯狂, 狂欢, 狂饮\nvi. 狂欢, 狂饮
+squash	n. 壁球, 南瓜(属植物), 挤压, 拥挤的人群, (英)果汁饮料\nvt. 压扁, 镇压, 压制\nvi. 被压扁, 挤入
+stance	n. 立场, 态度, 姿态, 站姿, 准备击球姿势\n[经] 地位, 形势
+stand-up	a. 单口喜剧的, 站立的, 直立的\nn. 单口喜剧(表演)
+standby	n. 备用品, 替代物, 待命(状态), 候补(机票); 可依靠的人\na. 备用的, 待命的, 候补的
+stanza	n. (诗的)节, 诗节; 演出期, (比赛的)局
+starter	n. (英)头盘, 开胃菜; 起动机, 起动器; 首发队员, 参赛者, 发令员; 发酵剂, 酵头; 开端者\n[计] 启动程序, 启动器
+staid	a. 古板的, 保守的, 稳重的, 一本正经的
+stellar	a. 杰出的, 一流的; 星的, 恒星的, 星球的; 主要的
+stereo	n. 立体声, 立体声音响(设备); 铅版, 立体照片\na. 立体声的, 立体的
+stereotype	n. 刻板印象, 成见, 陈规, 老套; 铅版\nvt. 对...形成刻板印象, 使一成不变; 用铅版印
+sticker	n. 贴纸, 标签, 张贴物; （口）坚持不懈的人; 难题; 尖刀, 刺\n[经] 呆滞商品
+stint	n. (一段)工作期, 任期; 节省, 限额\nvt. 节省, 限制\nvi. 节约
+stoke	vt. 给(炉子)添燃料, 拨旺(火); 激起, 煽动(情绪)\nvi. 司炉; （口）大吃
+stores	n. 商店（store的复数）; 储备物资, 补给品, 仓库; (英)百货商店\nv. 储存（store的第三人称单数）
+straggle	vi. 掉队, 落伍, 蔓延, 散乱\nn. 散乱的一群
+streak	n. 条纹, 斑纹; 一连串, 连续(的输赢); (性格中的)倾向, 特质\nvt. 加条纹\nvi. 飞跑, 疾驰; 裸奔; 变成条纹
+stressful	a. 有压力的, 紧张的, 令人焦虑的
+stringer	n. 特约记者, 兼职通讯员; 纵梁, 楼梯基; 上弦工人
+stripper	n. 脱衣舞者; 脱漆剂, 去漆药水; 剥离器, 剥皮器\n[化] 汽提塔
+stuck	a. 卡住的, 陷住的, 困住的, 被难住的\nstick的过去式和过去分词
+stunning	a. 极漂亮的, 极出色的, 令人震惊的, 使人晕倒的
+subduct	vi. (地质)(板块)俯冲, 潜没\nvt. 使俯冲; 减去, 拿掉\n[医] 下转
+subservient	a. 屈从的, 卑躬屈膝的, 奉承的; 次要的, 从属的
+substantial	a. 大量的, 可观的, 重大的, 实质的, 结实的, 坚固的\nn. 重要材料, 有实际价值的东西
+subtitle	n. 字幕, 副标题\nvt. 给...加字幕
+subtle	a. 微妙的, 细微的, 不易察觉的, 巧妙的, 敏锐的, 精细的, 狡猾的\n[医] 锐敏的; 精细的
+sucker	n. （口）易受骗的人, 笨蛋; （口）着迷的人; 吸盘, 吸管; 棒棒糖; 吸根; 乳儿
+suggestions	n. 建议, 意见（suggestion的复数）
+sultry	a. 闷热的; 性感的, 撩人的, 风骚的
+sunbathe	vi. 晒日光浴, 晒太阳\nn. 日光浴
+superficially	adv. 表面上, 肤浅地, 浅薄地
+supportive	a. 支持的, 给予帮助的, 鼓励的, 支撑的
+supposed	a. 所谓的, 假定的, 据称的; (be supposed to)应该, 被期望, 理应
+surely	adv. 想必, 无疑, 的确; 当然(用于回答); 稳妥地(slowly but surely)
+surf	n. 海浪, 拍岸浪\nvi. 冲浪; 浏览(网页), 换(电视频道)\nvt. 浏览(网站)
+surrogate	n. 代理人, 替代者, 代用品; 代孕母亲\na. 代理的, 替代的\nvt. 代理
+sustainable	a. 可持续的, 对环境无害的, 能维持的, 养得起的, 可以忍受的
+swathe	n. 大片(地区), 一长条; 带子, 绷带\nvt. 绑, 裹, 包围
+swearing	n. 骂人, 说脏话, 咒骂; 发誓, 宣誓
+swipe	vt. 刷(卡); (在触摸屏上)滑动; 猛击, 挥击; （口）偷\nn. 猛击, 挥击; 抨击, 尖刻的话
+tablet	n. 药片, 片剂; 平板电脑; 碑, 匾, 写字板, 便笺簿\n[化] 片剂
+tacit	a. 心照不宣的, 默许的, 不言而喻的, 缄默的
+tackiness	n. 俗气, 庸俗; 粘性, 粘着性
+take care	当心, 小心; 保重(道别用语); (take care of)照顾, 处理
+take part	参加, 参与(take part in)
+tandem	n. 双人自行车, 串联; (in tandem)协同, 同时, 一前一后\nadv. 一前一后地, 纵排地\na. 纵排的, 串联的
+tattoo	n. 文身, 刺青; 归营号, 军乐表演, 连续有节奏的敲击\nvt. 在...上文身; 连续有节奏地敲
+teen	n. 青少年(13至19岁)\na. 十几岁的, 青少年的
+temperamental	a. 喜怒无常的, 情绪化的, 易激动的; (机器等)时好时坏的; 气质的, 性格的
+tempted	a. 很想(做某事)的, 受诱惑的\nv. 引诱, 诱惑(tempt的过去式和过去分词)
+tenement	n. 廉价公寓, 经济公寓(楼), 出租的住房; 保有物\n[经] 地产, 住屋
+tenure	n. 任期, 任职; 终身职位(教职); (财产等的)保有, 保有期, 占有权
+terrier	n. 㹴, 㹴犬; 地籍册
+test case	n. 判例, 试验性案件; 测试用例, 检查实例
+thanksgiving	n. 感恩节(Thanksgiving); 感恩, 感谢; 感恩祈祷
+that's	abbr. that is 或 that has 的缩写
+they'd	abbr. they would 或 they had 的缩写
+Thespian	n. 演员\na. 戏剧的, 演剧的
+throughout	adv. 自始至终, 到处, 全部\nprep. 遍及, 贯穿, 在整个…期间
+thwart	vt. 阻挠, 挫败, 反对\nn. (船上的)划手座
+ticklish	a. 怕痒的, 棘手的, 难对付的, 敏感的; 不稳定的
+tiff	n. 小争吵, 口角\nvi. 争吵, 生气
+tinder	n. 火绒, 引火物, 易燃物
+tissue	n. (生物)组织, 纸巾, 面巾纸, 薄纱, 棉纸; 一套(谎言等)\n[化] 组织
+Titanic	a. 巨大的, 力大无比的; 四价钛的\nn. 泰坦尼克号(邮轮)
+tion	suf. 构成名词, 表示行为、过程、状态或结果
+topics	n. 主题, 话题, 论题（topic的复数）
+topping	n. (食物上的)配料, 浇头, 顶料; 修剪顶部\na. (英, 旧)极好的, 一流的
+torch	n. 火炬, 火把, (英)手电筒, 喷灯\nvt. 放火烧, 纵火焚烧
+tours	n. 旅游, 巡回演出（tour的复数）; 图尔(法国城市)
+trailer	n. 拖车, 挂车, (电影)预告片, 房车; 追踪者\nvt. 用拖车运
+trainer	n. 教练, 训练员, 驯兽师, 训练器; (英)运动鞋
+tram	n. 有轨电车, 电车轨道, 煤车\nvi. 乘电车\nvt. 用煤车运载
+transpire	vi. 被人知道, 发生, 泄露; (植物)蒸腾\nvt. 使蒸发, 使排出
+trek	vi. 艰苦跋涉, 长途跋涉, 徒步旅行\nn. 艰苦跋涉, 长途旅行
+tribute	n. 致敬, 敬意, 颂词, 悼念, 献礼; (a tribute to)证明...的价值, 显示...的好处; 贡品, 贡物
+tricky	a. 棘手的, 难对付的, 需要技巧的; 狡猾的
+trillion	num. 万亿, 一兆(10的12次方)\nn. 大量
+trio	n. 三人组, 三件一组, 三重唱, 三重奏
+throwback	n. 复古, 回归旧风格的事物, 返祖现象, 返祖者; 挫折
+troubling	a. 令人不安的, 令人烦恼的
+trout	n. 鳟鱼, 鳟鱼肉
+types	n. 类型, 种类（type的复数）\nv. 打字（type的第三人称单数）
+typically	adv. 通常, 一般; 典型地, 有代表性地
+ultrasonic	a. 超声的, 超声波的\nn. 超声波
+underclass	n. 下层社会, 底层阶级; (美)低年级学生
+undertaker	n. 殡仪员, 殡葬承办人; 承担者, 承办人
+unfriendly	a. 不友好的, 不友善的, 有敌意的, 不利的
+unjustified	a. 不合理的, 无正当理由的\n[计] 未对齐的
+unnerving	a. 令人不安的, 使人紧张的
+unregulated	a. 不受监管的, 未受管制的; 未经调节的
+unreserved	a. 无保留的, 完全的, 坦率的; 未预订的
+unresolved	a. 未解决的, 悬而未决的, 未澄清的; 犹豫不决的
+unseeded	a. (比赛中)非种子(选手)的; 未加晶种的
+unspoken	a. 未说出口的, 心照不宣的, 默契的
+unwarranted	a. 无根据的, 不必要的, 不正当的, 无端的; 未获保证的
+unwind	vi. 放松, 松弛\nvt. 解开, 展开(卷着的东西)
+upsetting	a. 令人不安的, 令人难过的, 令人心烦的\n[化] 镦粗; 镦锻
+VAT	abbr. 增值税(value-added tax)\nn. 大桶, 缸
+vcd	abbr. 影音光碟, 视频光盘(Video CD)\n[电] 可变电容二极管
+VCR	abbr. 盒式录像机(video cassette recorder)\n[化] 长春新碱
+venue	n. 场地, 会场, 举办地点\n[法] 审判地, 犯罪地点
+viable	a. 可行的, 切实可行的; 能存活的, 能生长发育的
+vibe	n. （口）氛围, 气氛, 感觉
+vibrant	a. 充满活力的, 生机勃勃的, (颜色)鲜艳的, 响亮的; 振动的
+video	n. 视频, 录像, 录像带, 影像\na. 视频的, 录像的
+vigilante	n. 自发维持治安者, 私自执法者, 治安维持会成员
+virtuoso	n. 艺术大师, 演奏名家, 技艺精湛者; 艺术品鉴赏家\na. 技艺精湛的
+voucher	n. 代金券, 优惠券, 票券, 凭证, 凭单; 证明者\nvt. 证实...的可靠性
+wasn't	abbr. was not 的缩写
+weren't	abbr. were not 的缩写
+we'd	abbr. we would, we had 或 we should 的缩写
+web	n. 网, 蜘蛛网, 网络, 万维网, 网状物, (错综复杂的)一套, 蹼; 织物, 卷筒纸\nvt. 使落入圈套, 在...上结网\nvi. 结网
+weeds	n. 杂草, 野草（weed的复数）; (寡妇的)丧服
+weekday	n. 工作日, 平日(周一至周五)
+weekdays	adv. 在工作日, 平日里\nn. 工作日（weekday的复数）
+well-being	n. 幸福, 健康, 安康, 福祉
+what's	abbr. what is 或 what has 的缩写
+wicket	n. (板球)三柱门, 击球区; 小门, 腰门, 售票窗口
+withdrawn	a. 孤僻的, 内向的, 沉默寡言的\nv. 撤回, 退出（withdraw的过去分词）
+workout	n. 锻炼, 健身, 训练; 试验, 试用
+wry	a. 揶揄的, 带讽刺意味的, 苦笑的; 扭歪的, 歪斜的
+ye	pron. (古)你们, 你\nart. (古, 仿古用)= the
+yours sincerely	（用于信件结尾）谨上, 您诚挚的
+yours truly	（用于信件结尾）谨上; （口, 幽默）我, 本人
+zesty	a. 风味浓郁的, 开胃的, 充满热情的, 有活力的
+buzz	n. 嗡嗡声, 嘈杂声; 兴奋, 热烈的气氛; 传闻, 风声; （口）打电话\nvi. 发出嗡嗡声; 充满(兴奋、议论等), 忙碌\nvt. 用蜂鸣器呼叫; （口）给…打电话
+select	a. 精选的, 优质的; 高级的, 只接纳特定人群的\nv. 选择, 挑选\nn. 精选品\n[计] 选定
+
+# Current senses missing from words with no learner marks (outside the review above) that a reader meets on screens,
+# where MW may not have them: slang, abbreviations, internet senses.
+symbol	n. 符号, 记号, 标志; 象征\n[计] 符号; 码元
+funeral	n. 葬礼, 丧礼\na. 葬礼的
+meme	n. 表情包, 梗, 网络迷因; 模因（文化基因）
+wifi	n. 无线网络, Wi-Fi
+broadband	n. 宽带\na. 宽带的
+upload	vt. 上传\nn. 上传, 上传的文件
+podcaster	n. 播客主播, 播客制作者
+influencer	n. 网红, 意见领袖, 有影响力的人; 影响者
+ghosting	n. （口）玩消失, 突然断联; （图像）重影, 鬼影
+spoiler	n. 剧透; （汽车）扰流板; 破坏者, 宠坏别人的人
+streaming	n. 流媒体, 在线播放, 流式传输\na. 流媒体的\n[电] 流
+crypto	n. （口）加密货币; 秘密成员, 秘密赞同者\na. 加密的
+NFT	abbr. 非同质化代币（non-fungible token）; 营养液膜技术（nutrient film technique）
+AR	abbr. 增强现实（augmented reality）; 应收账款（accounts receivable）
+drone	n. 无人机, 无人驾驶飞机; 雄蜂; 嗡嗡声; 懒惰者\nvi. 嗡嗡作声; 唠叨不休\nvt. 低沉地说
+self-driving	a. 自动驾驶的, 无人驾驶的
+telecommuting	n. 远程办公, 在家办公
+startup	n. 初创公司, 新创企业; 启动, 开办\n[计] 启动
+unicorn	n. 独角兽; 独角兽企业（估值超过十亿美元的初创公司）\n[医] 单角的
+open source	a. 开源的, 开放源代码的\nn. 开源
+contactless	a. 非接触式的, 免接触的（支付等）
+lockdown	n. 封锁, 封控, 禁足令; （监狱的）禁闭
+face mask	n. 口罩, 面罩; 面膜
+mindfulness	n. 正念; 留心, 警觉
+burnout	n. 精疲力竭, 职业倦怠; 烧尽, 熄火\n[化] 燃尽
+self-care	n. 自我关怀, 自我照顾
+gaslight	vt. 煤气灯操纵, 对…进行精神操控（使其怀疑自己的认知）\nn. 煤气灯光, 煤气灯
+woke	a. （口）警觉社会不公的, 觉醒的（常含贬义）\nv. wake的过去式
+echo chamber	n. 回音室, 信息茧房（只听到相同观点的环境）; 回声室
+streamer	n. 主播, 直播者; 横幅, 饰带, 彩带; 流光; 通栏标题
+viral	a. 病毒的, 病毒引起的; 迅速传播的, 爆红的\n[医] 病毒的
+trending	a. 热门的, 正在流行的\nv. 趋向, 倾向(trend的现在分词)
+troll	n. 网络喷子, 恶意挑衅者; （北欧传说）巨魔, 山怪; 曳绳钓\nv. 在网上恶意挑衅, 发帖引战; 曳绳钓鱼
+trolling	n. 网络钓鱼式挑衅, 发帖引战; 曳绳钓
+anime	n. 日本动画, 动漫\n[医] 硬树脂
+cloud	n. 云, 云状物, 阴影, 疑团; 云端, 云服务\nvt. 遮蔽, 使模糊, 使黯然\nvi. 变阴, 乌云密布
+tweet	n. 推文; 啁啾声\nv. 发推文; （鸟）啁啾
+feed	vt. 喂, 饲养, 供给, 输送\nvi. 吃东西, 进食\nn. 饲料, 一餐; （网站、应用的）信息流, 动态, 推送\n[计] 送纸
+cookie	n. 饼干, 小甜点; （网站的）Cookie（浏览器保存的记录登录状态等信息的小文件）; （口）人, 家伙
+bot	n. 机器人程序, 自动程序, 网络机器人\n[计] 磁带开始标志
+firewall	n. 防火墙\n[计] 防火墙, 隔离
+hacker	n. 黑客, 电脑高手
+browser	n. 浏览器; 随便翻看的人, 吃嫩叶的动物
+avatar	n. 头像, 虚拟形象, 化身; （印度教）神的化身
+handle	n. 柄, 把手; （社交媒体的）用户名, 账号名; 把柄\nvt. 处理, 应付, 操作, 触摸, 经营\nvi. 操纵, 搬运\n[计] 句柄
+DM	abbr. 私信（direct message）; 数学博士, 医学博士\nv. （口）发私信
+stan	n. （口）狂热粉丝, 死忠粉; 斯坦（男子名）\nvi. 狂热追捧
+ship	n. 船, 舰\nvt. 运送, 装运; （口）组CP, 希望（两人）成为情侣\nvi. 上船, 乘船
+tea	n. 茶, 茶叶; 下午茶; （口）八卦, 内幕\n[医] 茶剂, 浸剂
+basic	a. 基本的, 基础的; 碱性的; （口）普通无趣的, 随大流的\nn. 基本原理, 要素\n[计] BASIC语言
+extra	a. 额外的, 附加的; （口）过火的, 夸张的\nadv. 额外地, 特别地\nn. 额外的事物, 附加费; 临时演员
+lit	v. light的过去式和过去分词\na. 点着的, 照亮的; （口）很棒的, 很嗨的; 喝醉的
+salty	a. 咸的, 含盐的; 尖刻的, 粗俗的; （口）不爽的, 酸溜溜的; 海洋的
+shade	n. 阴凉处, 荫; 灯罩, 遮光物; 色调, 浓淡; 细微差别; （口）暗讽, 嘲讽\nvt. 遮蔽, 使阴暗, 渐变\n[计] 底纹
+flex	vt. 弯曲, 屈伸（肢体）, 绷紧（肌肉）; （口）炫耀\nvi. 弯曲\nn. 屈曲; （口）炫耀; （英）电线
+ghost	n. 鬼, 幽灵, 幻影; 一丝, 一点\nvt. （口）突然断联, 玩消失; 代笔\nvi. 鬼似地游荡
+slay	vt. 杀死, 残杀; （口）使倾倒, 让人惊艳\nvi. （口）表现超棒
+cancel	vt. 取消, 删去, 抵销, 盖销; （口）抵制, 封杀(某人)\nvi. 相互抵销\nn. 取消, 撤销\n[计] 作废
+cringe	vi. 畏缩, 退缩; （口）感到尴尬, 起鸡皮疙瘩\nn. 畏缩; （口）尴尬, 令人尴尬的事\na. （口）令人尴尬的
+sus	a. （口）可疑的, 不对劲的\nn. 嫌疑犯; 可疑行为
+cap	n. 帽子, 盖子; 上限, 限额; （口）谎话, 吹牛（no cap 不骗你）\nvt. 覆盖, 给…加盖; 胜过; 限制, 设上限\nvi. （口）撒谎, 吹牛\n[计] 容量
+simp	n. （口）舔狗, 卑微讨好者; 笨人\nvi. （口）卑微讨好
+toxic	a. 有毒的, 中毒的; 有害的, 伤人的, 恶劣的（关系、环境等）\n[医] 中毒的, 毒物的
+Adulting	n. （口）像个成年人一样处理生活琐事（如缴费、做家务）
+biometric	a. 生物识别的, 生物特征的; 生物统计的
+phishing	n. 网络钓鱼, 网络诈骗

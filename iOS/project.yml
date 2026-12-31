@@ -1,0 +1,130 @@
+# Dict on iPhone: the app (查词, 历史, 收藏, 设置, a Shortcuts action for Back Tap) and an Action extension
+# ("Dict 查词" in the share sheet). The lookup itself is the Mac app's code: the files under ../Sources/Dict listed in
+# `shared` are compiled into both targets unchanged. Generate with `xcodegen generate` in this directory.
+name: DictPhone
+options:
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targetTemplates:
+  Shared:
+    sources:
+      - path: Shared
+      - path: ../Sources/Dict/AppDefaults.swift
+      - path: ../Sources/Dict/Connectivity.swift
+      - path: ../Sources/Dict/Deadline.swift
+      - path: ../Sources/Dict/ECDict.swift
+      - path: ../Sources/Dict/Explainer.swift
+      - path: ../Sources/Dict/History.swift
+      - path: ../Sources/Dict/HistoryLookupWriter.swift
+      - path: ../Sources/Dict/FSRS.swift
+      - path: ../Sources/Dict/KeyStore.swift
+      - path: ../Sources/Dict/LookupModel.swift
+      - path: ../Sources/Dict/LookupTiming.swift
+      - path: ../Sources/Dict/PhoneLookupPolicy.swift
+      - path: ../Sources/Dict/MerriamWebster.swift
+      - path: ../Sources/Dict/Phrases.swift
+      - path: ../Sources/Dict/ListMarkers.swift
+      - path: ../Sources/Dict/Prompts.swift
+      - path: ../Sources/Dict/Reference.swift
+      - path: ../Sources/Dict/SelectedTerm.swift
+      - path: ../Sources/Dict/Senses.swift
+      - path: ../Sources/Dict/SenseSelection.swift
+      - path: ../Sources/Dict/StreamEvents.swift
+      - path: ../Sources/Dict/StructuredPreview.swift
+      - path: ../Sources/Dict/SentenceExtraction.swift
+      - path: ../Sources/Dict/SentenceWords.swift
+      - path: ../Sources/Dict/ProviderModels.swift
+      - path: ../Sources/Dict/ScreenLines.swift
+      - path: ../Sources/Dict/SentenceSpeaker.swift
+      - path: ../Sources/Dict/SpeechCache.swift
+      - path: ../Sources/Dict/WordContrast.swift
+      - path: ../Resources/MWLogo-LightBG.png
+      - path: ../Resources/MWLogo-DarkBG.png
+targets:
+  DictPhone:
+    type: application
+    platform: iOS
+    templates: [Shared]
+    sources:
+      - path: App
+      # The 42 MB dictionary lives in the app only; the extension reads it from here. Made by the pre-build script
+      # (scripts/ecdict-if-stale.sh), so a fresh checkout doesn't have them yet.
+      - path: ../data/ecdict.sqlite
+        optional: true
+      - path: ../data/ECDICT-LICENSE.txt
+        optional: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.enjoytimes.dict.phone
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: App/DictPhone.entitlements
+      properties:
+        com.apple.security.application-groups: [group.io.github.enjoytimes.dict.phone]
+        keychain-access-groups: ["$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Dict
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        DictKeychainGroup: "$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"
+        DictAppGroup: group.io.github.enjoytimes.dict.phone
+    # The dictionary is built here too when its builder or lists changed (scripts/ecdict-if-stale.sh).
+    preBuildScripts:
+      - name: Build ECDICT if stale
+        script: '"$SRCROOT/../scripts/ecdict-if-stale.sh"'
+        inputFiles:
+          - $(SRCROOT)/../scripts/build-ecdict.py
+          - $(SRCROOT)/../scripts/ecdict-fixes.tsv
+          - $(SRCROOT)/../scripts/ecdict-additions.tsv
+        # Everything the builder may write: on a fresh checkout it downloads ECDICT and its licence first.
+        outputFiles:
+          - $(SRCROOT)/../data/ecdict.sqlite
+          - $(SRCROOT)/../data/ecdict.sqlite.building
+          - $(SRCROOT)/../data/ecdict.sqlite.building-journal
+          - $(SRCROOT)/../data/ecdict.lock
+          - $(SRCROOT)/../data/ecdict.csv
+          - $(SRCROOT)/../data/ecdict.csv.part
+          - $(SRCROOT)/../data/ECDICT-LICENSE.txt
+          - $(SRCROOT)/../data/ECDICT-LICENSE.txt.part
+    dependencies:
+      - target: DictLookup
+  DictLookup:
+    type: app-extension
+    platform: iOS
+    templates: [Shared]
+    sources:
+      - Lookup
+      - path: App/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.enjoytimes.dict.phone.lookup
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: Lookup/DictLookup.entitlements
+      properties:
+        com.apple.security.application-groups: [group.io.github.enjoytimes.dict.phone]
+        keychain-access-groups: ["$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"]
+    info:
+      path: Lookup/Info.plist
+      properties:
+        CFBundleDisplayName: Dict 查词
+        DictKeychainGroup: "$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"
+        DictAppGroup: group.io.github.enjoytimes.dict.phone
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.ui-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ActionViewController
+          NSExtensionAttributes:
+            # Show whenever the share payload includes text, even if apps attach a URL or image alongside it.
+            NSExtensionActivationRule: 'SUBQUERY(extensionItems, $item, SUBQUERY($item.attachments, $att, ANY $att.registeredTypeIdentifiers UTI-CONFORMS-TO "public.text").@count > 0).@count > 0'

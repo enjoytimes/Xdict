@@ -1,0 +1,35 @@
+# Swift / Xcode
+.build/
+.swiftpm/
+build/
+dist/
+coverage/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcodeproj/
+*.xcarchive
+*.xcresult
+*.dSYM/
+*.dmg
+*.profraw
+*.profdata
+
+# Signing & secrets
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+*.provisionprofile
+keys.json
+
+# Generated data & local assets
+data/
+Resources/MWLogo-*.png
+error.log
+
+# OS
+.DS_Store
+._*
