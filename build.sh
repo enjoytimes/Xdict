@@ -86,6 +86,7 @@ if [[ "${1:-}" == "--install" ]]; then
   mkdir -p ~/Applications
   rm -rf ~/Applications/Dict.app ~/Applications/Xdict.app
   cp -R "$APP" ~/Applications/
+  rm -rf "$APP" build/Dict.app
   open ~/Applications/Xdict.app
   echo "Installed to ~/Applications/Xdict.app"
 fi
