@@ -6104,10 +6104,10 @@ struct SettingsLayoutTests {
     @Test func theMenuHoldsOnlyTheActions() {
         let menu = AppDelegate.statusMenu(target: nil)
         let titles = menu.items.map { $0.isSeparatorItem ? "—" : $0.title }
-        #expect(titles == ["查询选中文字", "手动输入…", "历史与收藏…", "—", "设置…", "—", "退出 Dict"])
+        #expect(titles == ["查询选中文字", "手动输入…", "历史与收藏…", "—", "设置…", "—", "退出 Xdict"])
         #expect(menu.items[0].keyEquivalent == "d" && menu.items[0].keyEquivalentModifierMask == [.option])
         #expect(menu.item(withTitle: "设置…")?.keyEquivalent == ",")
-        #expect(menu.item(withTitle: "退出 Dict")?.keyEquivalent == "q")
+        #expect(menu.item(withTitle: "退出 Xdict")?.keyEquivalent == "q")
     }
 
     @Test func settingsAreToolbarTabs() throws {

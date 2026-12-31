@@ -74,7 +74,7 @@ targets:
     info:
       path: App/Info.plist
       properties:
-        CFBundleDisplayName: Dict
+        CFBundleDisplayName: Xdict
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         DictKeychainGroup: "$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"
@@ -119,7 +119,7 @@ targets:
     info:
       path: Lookup/Info.plist
       properties:
-        CFBundleDisplayName: Dict 查词
+        CFBundleDisplayName: Xdict 查词
         DictKeychainGroup: "$(AppIdentifierPrefix)io.github.enjoytimes.dict.phone.shared"
         DictAppGroup: group.io.github.enjoytimes.dict.phone
         NSExtension:

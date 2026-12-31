@@ -624,7 +624,7 @@ final class HistoryWindow {
             let view = HistoryView(store: .shared, play: { url, word in WordAudio.shared.play(url, word: word) },
                                    lookUp: { [weak self] entry in self?.lookUp(entry) })
             let w = NSWindow(contentViewController: NSHostingController(rootView: view))
-            w.title = "Dict"
+            w.title = "Xdict"
             w.styleMask = [.titled, .closable, .miniaturizable, .resizable, .fullSizeContentView]
             w.isReleasedWhenClosed = false
             w.setContentSize(NSSize(width: 860, height: 560))

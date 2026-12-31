@@ -30,7 +30,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.mainMenu = Self.makeEditMenu()
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "character.book.closed", accessibilityDescription: "Dict")
+        statusItem.button?.image = NSImage(systemSymbolName: "character.book.closed", accessibilityDescription: "Xdict")
 
         let menu = Self.statusMenu(target: self)
         statusItem.menu = menu
@@ -102,7 +102,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         menu.addItem(.separator())
         add("设置…", #selector(openSettings), ",")
         menu.addItem(.separator())
-        add("退出 Dict", #selector(NSApplication.terminate(_:)), "q")
+        add("退出 Xdict", #selector(NSApplication.terminate(_:)), "q")
         menu.items.last?.target = nil  // NSApp, through the responder chain
         return menu
     }

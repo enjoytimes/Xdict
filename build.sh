@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Builds Dict.app into ./build. Pass --install to copy it to ~/Applications and launch it.
+# Builds Xdict.app into ./build. Pass --install to copy it to ~/Applications and launch it.
 # UNIVERSAL=1 builds for both Apple silicon and Intel (used by scripts/package.sh).
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -23,10 +23,10 @@ if [[ -n "$(find Sources Package.swift -newer "$BINARY" -type f | head -1)" ]]; 
   echo "error: $BINARY is older than the sources" >&2
   exit 1
 fi
-APP=build/Dict.app
+APP=build/Xdict.app
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS"
-cp "$BINARY" "$APP/Contents/MacOS/Dict"
+cp "$BINARY" "$APP/Contents/MacOS/Xdict"
 mkdir -p "$APP/Contents/Resources"
 scripts/ecdict-if-stale.sh
 cp data/ecdict.sqlite data/ECDICT-LICENSE.txt "$APP/Contents/Resources/"
@@ -43,8 +43,9 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <plist version="1.0">
 <dict>
   <key>CFBundleIdentifier</key><string>io.github.enjoytimes.dict</string>
-  <key>CFBundleName</key><string>Dict</string>
-  <key>CFBundleExecutable</key><string>Dict</string>
+  <key>CFBundleName</key><string>Xdict</string>
+  <key>CFBundleDisplayName</key><string>Xdict</string>
+  <key>CFBundleExecutable</key><string>Xdict</string>
   <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>1.14.1</string>
@@ -67,22 +68,24 @@ fi
 echo "Built $APP"
 
 if [[ "${1:-}" == "--install" ]]; then
+  pkill -x Xdict 2>/dev/null || true
   pkill -x Dict 2>/dev/null || true
   for _ in {1..50}; do
-    pgrep -x Dict >/dev/null || break
+    (pgrep -x Xdict >/dev/null || pgrep -x Dict >/dev/null) || break
     sleep 0.1
   done
-  if pgrep -x Dict >/dev/null; then
+  if pgrep -x Xdict >/dev/null || pgrep -x Dict >/dev/null; then
+    pkill -9 -x Xdict 2>/dev/null || true
     pkill -9 -x Dict 2>/dev/null || true
     sleep 0.5
-    if pgrep -x Dict >/dev/null; then
-      echo "error: Dict is still running after SIGKILL" >&2
+    if pgrep -x Xdict >/dev/null || pgrep -x Dict >/dev/null; then
+      echo "error: Xdict is still running after SIGKILL" >&2
       exit 1
     fi
   fi
   mkdir -p ~/Applications
-  rm -rf ~/Applications/Dict.app
+  rm -rf ~/Applications/Dict.app ~/Applications/Xdict.app
   cp -R "$APP" ~/Applications/
-  open ~/Applications/Dict.app
-  echo "Installed to ~/Applications/Dict.app"
+  open ~/Applications/Xdict.app
+  echo "Installed to ~/Applications/Xdict.app"
 fi

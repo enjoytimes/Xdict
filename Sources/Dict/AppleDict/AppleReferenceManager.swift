@@ -182,7 +182,7 @@ final class AppleReferenceManager: ObservableObject {
             // Only "someone else holds it" is waited out; any other error would be waited on forever.
             guard errno == EWOULDBLOCK || errno == EINTR else { throw AppleDictError.malformed("cannot lock the index folder (errno \(errno))") }
             if isCancelled() { throw CancellationError() }
-            progress(0, "另一个 Dict 正在建立索引")
+            progress(0, "另一个 Xdict 正在建立索引")
             Thread.sleep(forTimeInterval: 1)
         }
         defer { flock(lockFD, LOCK_UN) }

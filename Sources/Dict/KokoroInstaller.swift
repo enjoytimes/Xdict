@@ -68,7 +68,7 @@ final class KokoroInstaller: ObservableObject {
     func install() {
         guard pid == nil else { return }
         guard let script else {
-            state = .failed("Dict 里没有安装脚本")
+            state = .failed("Xdict 里没有安装脚本")
             return
         }
         var environment = ProcessInfo.processInfo.environment

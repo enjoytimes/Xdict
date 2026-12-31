@@ -106,9 +106,9 @@ private struct LoginItemSection: View {
 
     var body: some View {
         Section("启动") {
-            Toggle("登录时自动启动 Dict", isOn: Binding(get: { loginItem.isEnabled }, set: { loginItem.setEnabled($0) }))
+            Toggle("登录时自动启动 Xdict", isOn: Binding(get: { loginItem.isEnabled }, set: { loginItem.setEnabled($0) }))
             if loginItem.state == .requiresApproval {
-                Footnote("请在系统设置的登录项中允许 Dict 自动启动。")
+                Footnote("请在系统设置的登录项中允许 Xdict 自动启动。")
                 Button("打开登录项设置…") { loginItem.openSystemSettings() }
                 Button("取消自动启动申请") { loginItem.setEnabled(false) }
             } else if loginItem.state == .notFound || loginItem.state == .unknown {
@@ -388,8 +388,8 @@ private struct DictionarySettings: View {
                 Text("离线词典")
             } footer: {
                 Footnote("用来判断一个词是不是单词、它是哪个词的变形、有哪些短语，以及没有 Merriam-Webster 释义时给模型的中文参考。"
-                    + "ECDICT 还提供考试标签和词频星级，由 skywind3000 整理（MIT 许可；它汇集的部分早期资料未注明授权），Dict 修正了部分释义并补充了新词。"
-                    + "Apple 词典用「词典」App 里下载的牛津美式英语词典和牛津英汉汉英词典；不提供考试标签和词频星级；Dict 自己补进 ECDICT 的新词（如 quiet quitting）Apple 词典没有时仍会用。"
+                    + "ECDICT 还提供考试标签和词频星级，由 skywind3000 整理（MIT 许可；它汇集的部分早期资料未注明授权），Xdict 修正了部分释义并补充了新词。"
+                    + "Apple 词典用「词典」App 里下载的牛津美式英语词典和牛津英汉汉英词典；不提供考试标签和词频星级；Xdict 自己补进 ECDICT 的新词（如 quiet quitting）Apple 词典没有时仍会用。"
                     + "首次使用要在后台建立索引（约十几秒），之后沿用；词典内容不会被复制，索引里只有词形和位置。")
             }
             .onAppear { apple.refresh() }

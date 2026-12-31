@@ -194,7 +194,7 @@ actor CodexAppServer {
             timing.mark("processLaunched")
             timing.mark("serverProcessLaunched")
             do {
-                _ = try await client.request("initialize", params: ["clientInfo": ["name": "dict_lookup", "title": "Dict",
+                _ = try await client.request("initialize", params: ["clientInfo": ["name": "dict_lookup", "title": "Xdict",
                     "version": Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "development"],
                     "capabilities": ["experimentalApi": true]])
                 client.notify("initialized", params: [:])

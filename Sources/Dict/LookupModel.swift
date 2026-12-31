@@ -9,9 +9,9 @@ enum CaptureFailure: Equatable {
 
     var message: String {
         switch self {
-        case .permission: return "没有读到句子：Dict 的「辅助功能」权限未开启"
+        case .permission: return "没有读到句子：Xdict 的「辅助功能」权限未开启"
         case .unresponsive: return "没有读到句子：当前应用没有响应，只查了选中的词"
-        case .screenRecording: return "没有读到句子：Kindle 这类把文字画成图片的 App，要开启 Dict 的「屏幕录制」权限才能读出整句"
+        case .screenRecording: return "没有读到句子：Kindle 这类把文字画成图片的 App，要开启 Xdict 的「屏幕录制」权限才能读出整句"
         }
     }
 }
@@ -901,7 +901,7 @@ enum PhoneLookupServiceError: LocalizedError {
         switch self {
         case .networkNotAllowed: return "本次查询仅使用本机服务；在线词典、发音和云端释义已关闭。"
         case .localModelNotAllowed: return "本次查询不使用本机模型。"
-        case .localUnavailableInExtension: return "共享面板不运行本机模型，可在 Dict App 中使用。这里仍可查看本地词典释义。"
+        case .localUnavailableInExtension: return "共享面板不运行本机模型，可在 Xdict App 中使用。这里仍可查看本地词典释义。"
         }
     }
 }

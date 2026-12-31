@@ -15,9 +15,9 @@ actor HistoryLookupWriter {
         var errorDescription: String? {
             switch self {
             case .busy: return "历史数据库正忙，本次改动未保存，请稍后重试。"
-            case .newerDatabase: return "历史数据库需要更新，请先打开最新版本的 Dict。"
+            case .newerDatabase: return "历史数据库需要更新，请先打开最新版本的 Xdict。"
             case .missingEntry: return "这条历史已被删除或无法读取，本次改动未保存。"
-            case .corruptDatabase: return "历史数据库无法读取，请打开 Dict 检查和修复。"
+            case .corruptDatabase: return "历史数据库无法读取，请打开 Xdict 检查和修复。"
             case let .storage(reason): return "历史没能保存（\(reason)）。"
             }
         }

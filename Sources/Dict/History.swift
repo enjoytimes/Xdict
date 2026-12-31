@@ -455,7 +455,7 @@ final class HistoryStore: ObservableObject {
             }
             guard version != nil else {
                 if failure == nil {
-                    failure = "无法打开查词历史（\(reason)），本次查的词只保留到退出 Dict。"
+                    failure = "无法打开查词历史（\(reason)），本次查的词只保留到退出 Xdict。"
                 }
                 sqlite3_close(db)
                 db = nil
@@ -465,7 +465,7 @@ final class HistoryStore: ObservableObject {
         HistoryDatabase.protect(url)
         if let version, version > Self.schemaVersion {
             isReadOnly = true
-            failure = "查词历史文件来自更新版本的 Dict，这里只能查看，新查的词不会保存。"
+            failure = "查词历史文件来自更新版本的 Xdict，这里只能查看，新查的词不会保存。"
         }
         load()
         configure?(self)

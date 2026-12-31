@@ -9,7 +9,7 @@ A macOS menu bar dictionary: select a word anywhere and press **⌥D**.
 
 ```sh
 ./scripts/create-signing-identity.sh  # once: local code-signing certificate
-./build.sh                            # → build/Dict.app
+./build.sh                            # → build/Xdict.app
 ./build.sh --install                  # copy to ~/Applications and launch
 swift test                            # unit tests
 ```
@@ -121,7 +121,7 @@ its Chinese meaning, and a translation of the sentence. The matching English def
 - **⌥D in Kindle**: the copy's citation ("Author. Title (p. 58). … Kindle Edition.") is dropped, and the sentence is read
   from the screen around the copied word nearest the pointer, so 本句中的意思 works there too. Apple Books' "Excerpt From"
   block is dropped the same way.
-- `open -n -g Dict.app --args --readpoint <x> <y> --out <file> [--show-text]` reads a screen point as a hover would and
+- `open -n -g Xdict.app --args --readpoint <x> <y> --out <file> [--show-text]` reads a screen point as a hover would and
   writes how (Accessibility, then the screen), with timings.
 
 ## History and favorites (历史与收藏)
@@ -130,7 +130,7 @@ Every word and phrase looked up is recorded, with what the popup showed: pronunc
 sentence it was read in and its meaning there, the explanation, the English definitions and 中文参考 if it was opened.
 Reading an entry again makes no dictionary or model request; 重新查询 runs a fresh lookup in the popup.
 
-- Open it from the menu bar → **历史与收藏…**, the 🕘 button in the popup, or by opening Dict.app again while it runs.
+- Open it from the menu bar → **历史与收藏…**, the 🕘 button in the popup, or by opening Xdict.app again while it runs.
 - Two pages: **历史** lists every lookup by day; **收藏** lists favorite words once each, newest first, with every
   sentence the word was looked up in. A favorite is on both pages; anything else only on 历史.
 - Entries are grouped by day; the same word in the same sentence on the same day is one entry (×2, ×3…).
@@ -149,7 +149,7 @@ Reading an entry again makes no dictionary or model request; 重新查询 runs a
 - `⌥D`: look up the current selection. With nothing selected, a search box opens for typing.
 - Menu bar icon → choose the Ollama model, toggle auto-play, open settings (keys, explanation engine)
 - `Esc` or clicking elsewhere closes the panel; this also cancels pending lookups and stops audio
-- `Dict.app/Contents/MacOS/Dict --selftest <word> [--sentence "<sentence>"] [--engine claudeCode|claudeAPI|local] [--model <ollama model>] [--source apple|ecdict] [--ecdict off] [--defs on] [--dump <dir>]`: run the whole pipeline from the terminal; exits non-zero on failure. `--dump` saves the raw MW responses (not the requests, which carry the keys).
+- `Xdict.app/Contents/MacOS/Xdict --selftest <word> [--sentence "<sentence>"] [--engine claudeCode|claudeAPI|local] [--model <ollama model>] [--source apple|ecdict] [--ecdict off] [--defs on] [--dump <dir>]`: run the whole pipeline from the terminal; exits non-zero on failure. `--dump` saves the raw MW responses (not the requests, which carry the keys).
 
 ## iOS companion app
 

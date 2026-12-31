@@ -161,7 +161,7 @@ private struct ExtensionCard: View {
             }
             // The first lookup is of the shared text itself; later ones are of words tapped in it.
             .onChange(of: model.query) { if shared == nil, !model.query.isEmpty { shared = model.query } }
-            .navigationTitle("Dict 查词")
+            .navigationTitle("Xdict 查词")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("完成", action: done) } }
         }

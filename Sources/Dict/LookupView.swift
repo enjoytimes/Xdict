@@ -525,7 +525,7 @@ struct LookupView: View {
     /// Kindle draws its pages as images: the word and its sentence are read from the screen, which needs permission.
     private var screenRecordingHint: some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text("Kindle 这类 App 把文字画成图片，Dict 要开启「屏幕录制」权限才能读出指针下的词和整句。截图只在本机识别；读出的词和句子会像 ⌥D 一样交给释义引擎，并记入历史。开启后重新打开 Dict。")
+            Text("Kindle 这类 App 把文字画成图片，Xdict 要开启「屏幕录制」权限才能读出指针下的词和整句。截图只在本机识别；读出的词和句子会像 ⌥D 一样交给释义引擎，并记入历史。开启后重新打开 Xdict。")
                 .font(.callout).fixedSize(horizontal: false, vertical: true)
             Button("打开系统设置") { ScreenText.openSettings() }
         }
